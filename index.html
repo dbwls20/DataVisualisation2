@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>A Student's Day in Melbourne</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+<h1>A Student's Day in Melbourne</h1>
+<p class="subtitle">
+        Can students spend a full day in Melbourne city centre without paying for space?
+    </p>
+<div class="section">
+<h2>Introduction</h2>
+<p>
+            This visualisation explores whether Melbourne city centre can support students
+            during a normal day without needing to pay for private spaces. I compare free
+            facilities with pedestrian activity to understand which areas may be more
+            student-friendly.
+        </p>
+</div>
+<div class="section">
+<h2>What counts as student-friendly?</h2>
+<p>
+            In this project, student-friendly places are spaces that support daily student
+            needs: toilets, drinking water, study spaces, rest areas, and walkability.
+            Walkability is treated as a proxy using pedestrian activity, rather than as a
+            direct measure of footpath quality.
+        </p>
+<div class="icon">
+    <div>
+        <span class="emoji_icon" role="img" aria-label="Toilet icon">🚻</span><br>
+        Toilet
+    </div>
+
+    <div>
+        <span class="emoji_icon" role="img" aria-label="Drinking water icon">💧</span><br>
+        Drinking Water
+    </div>
+
+    <div>
+        <span class="emoji_icon" role="img" aria-label="Study space icon">📚</span><br>
+        Study Space
+    </div>
+
+    <div>
+        <span class="emoji_icon" role="img" aria-label="Rest area icon">🪑</span><br>
+        Rest Area
+    </div>
+
+    <div>
+        <span class="emoji_icon" role="img" aria-label="Walkability proxy icon">🚶</span><br>
+        Walkability Proxy
+    </div>
+</div>
+</div>
+<div class="section">
+<h2>Free facility locations</h2>
+<p>
+            These maps show where free facilities are located in Melbourne. The first map
+            gives a general view of all facilities, while the second map groups facilities
+            by student need. This establishes the supply side before comparing it with
+            pedestrian demand.
+        </p>
+<div class="chart_full" id="facility_point_map">
+<p class="chart_placeholder">Chart 1: Facility point map</p>
+</div><p class="chart_caption">Chart 1: Free facilities cluster most strongly around the CBD and Carlton, while outer edges have thinner coverage.</p>
+<div class="chart_full" id="facility_category_map">
+<p class="chart_placeholder">Chart 2: Facility category map</p>
+</div><p class="chart_caption">Chart 2: Water facilities dominate the free-support network, with basic-need and study-rest facilities appearing less often.</p>
+</div>
+<div class="section">
+<h2>Facility types and supply</h2>
+<p>
+            This section looks at the different types of free facilities available for
+            students. The facility type map is split into separate panels: Map 1 shows
+            toilets only, Map 2 shows drinking water only, and Map 3 shows study places
+            only. The summary charts then make the count imbalance easier to compare:
+            drinking fountains are common, toilets are fewer, and study places are very
+            limited.
+        </p>
+<div class="chart_full" id="facility_type_map">
+<p class="chart_placeholder">Chart 3: Facility type map</p>
+</div><p class="chart_caption">Chart 3: Splitting the map by type shows that drinking water is widespread, while study places are concentrated in only a few areas.</p>
+<div class="chart_row">
+<div class="chart_card"><div id="facility_type_bar_chart">
+<p class="chart_placeholder">Chart 4: Facility count by type</p>
+</div><p class="chart_caption">Chart 4: Drinking fountains (302) far outnumber toilets (74) and study places (16), showing a major imbalance in student support.</p></div>
+<div class="chart_card"><div id="student_need_bar_chart">
+<p class="chart_placeholder">Chart 5: Facility share by student need category</p>
+</div><p class="chart_caption">Chart 5: The student-need split is heavily weighted toward water, leaving study and rest support as the smallest share.</p></div>
+</div>
+</div>
+<div class="section">
+<h2>Facility density and clustering</h2>
+<p>
+            This section explores whether free facilities are evenly distributed or clustered
+            in certain parts of the city. The grid density maps divide central Melbourne
+            into regular cells, then place a symbol at the centre of each occupied cell.
+            Larger and darker symbols show stronger clusters, while the grey grid keeps
+            the comparison tied to location without adding a busy street-map background.
+        </p>
+<p class="method_note">
+            Method note: the main grid uses cells of roughly 300m by 390m. The road
+            basemap is removed here so the chart focuses on summarised density, not exact
+            street position.
+        </p>
+<div class="chart_full" id="facility_density_grid_map">
+<p class="chart_placeholder">Chart 6: Facility density grid map</p>
+</div><p class="chart_caption">Chart 6: The densest facility cells sit in the CBD Core, with the strongest single cell containing 13 facilities.</p>
+<div class="chart_full" id="facility_density_by_category_map">
+<p class="chart_placeholder">Chart 7: Facility need grid maps</p>
+</div><p class="chart_caption">Chart 7: Grid comparison confirms that water coverage drives most density, while study-rest cells remain sparse.</p>
+</div>
+<blockquote class="insight">
+        Key insight: drinking fountains dominate the network, but study spaces are rare enough
+        that spatial coverage can look strong while student work support remains weak.
+    </blockquote>
+<div class="section">
+<h2>Pedestrian activity patterns</h2>
+<p>
+            This section uses pedestrian activity data to show where and when people are
+            most active in the city. This matters because student-friendly facilities are
+            more useful when they are close to busy areas, especially around class start,
+            lunch, and evening travel times.
+        </p>
+<div class="chart_full" id="pedestrian_hotspot_map">
+<p class="chart_placeholder">Chart 8: Pedestrian hotspot proportional symbol map</p>
+</div><p class="chart_caption">Chart 8: The busiest pedestrian hotspots concentrate around Swanston Street and Flinders Street rather than Docklands or Carlton.</p>
+<div class="chart_full" id="pedestrian_hour_line_chart">
+<p class="chart_placeholder">Chart 9: Average pedestrian activity by hour</p>
+</div><p class="chart_caption">Chart 9: Pedestrian activity rises from late morning and peaks around 5 PM, with lunch-time activity also clearly elevated.</p>
+</div>
+<div class="section">
+<h2>Time-based pedestrian maps</h2>
+<p>
+            These maps compare pedestrian activity at different times of the day. I chose
+            1 PM and 6 PM because they represent lunch time and evening activity. Both
+            maps use the same colour and size scale so the comparison is direct.
+        </p>
+<p class="method_note">
+            The final grid map in this section aggregates pedestrian sensors into the same
+            grid idea used for facilities. This makes it easier to compare broad activity
+            zones instead of focusing only on individual sensor points.
+        </p>
+<div class="chart_row">
+<div class="chart_card"><div id="pedestrian_1pm_map">
+<p class="chart_placeholder">Chart 10: Pedestrian activity at 1 PM map</p>
+</div><p class="chart_caption">Chart 10: At 1 PM, the strongest activity remains around Swanston Street and nearby central sensors.</p></div>
+<div class="chart_card"><div id="pedestrian_6pm_map">
+<p class="chart_placeholder">Chart 11: Pedestrian activity at 6 PM map</p>
+</div><p class="chart_caption">Chart 11: At 6 PM, evening movement is still concentrated in the CBD Core, especially around Swanston Street and Elizabeth Street.</p></div>
+</div>
+<div class="chart_full" id="pedestrian_density_grid_map">
+<p class="chart_placeholder">Chart 12: Pedestrian activity grid map</p>
+</div><p class="chart_caption">Chart 12: Pedestrian demand is most concentrated in central CBD grid cells, creating pressure where facility supply is uneven.</p>
+</div>
+<div class="section">
+<h2>Facility supply vs pedestrian demand</h2>
+<p>
+            This final section compares busy pedestrian locations with free facility
+            locations. The goal is to visually identify possible gaps where many people are
+            present but student-friendly facilities may be limited, then summarise which
+            central areas appear most supportive for a student day in the city.
+        </p>
+<div class="chart_full" id="busy_facility_overlay_map">
+<p class="chart_placeholder">Chart 13: Busy places and free facilities overlay map</p>
+</div><p class="chart_caption">Chart 13: The overlay highlights where high pedestrian demand and free facilities align, and where busy areas may still feel under-supported.</p>
+<div class="chart_full" id="final_ranking_chart">
+<p class="chart_placeholder">Chart 14: Final student-friendly ranking or gap summary</p>
+</div><p class="chart_caption">Chart 14: CBD Core and Carlton score highest overall, while Flagstaff / West CBD is the clearest pressure area.</p>
+<div class="conclusion_box">
+<h3>Conclusion</h3>
+<p>
+                Carlton and the CBD Core score highest, but for different reasons: Carlton
+                has 125 facilities with lower pedestrian demand, while the CBD Core carries
+                about 700,881 average daily pedestrian movements. Flagstaff / West CBD is the
+                clearest pressure area, with only 23 facilities, no study places, and a gap
+                score of 15. Across the whole dataset there are only 16 study places, so a
+                no-cost student day is much better supported for water and toilets than for
+                staying and studying.
+            </p>
+</div>
+</div>
+<footer>
+<p>Created by Yujin Sung | FIT2179 Data Visualisation 2 | Monash University | May 2026</p>
+<p>Data sources: City of Melbourne Open Data Portal facilities and pedestrian sensors | OpenStreetMap contributors</p>
+<p>Map data copyright <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors, ODbL licence</a></p></footer>
+<script>
+        const charts = [
+            { id: "facility_point_map", spec: "chart_01_facility_point_map.vl.json" },
+            { id: "facility_category_map", spec: "chart_02_facility_category_map.vl.json" },
+            { id: "facility_type_map", spec: "chart_03_facility_type_map.vl.json" },
+            { id: "facility_type_bar_chart", spec: "chart_04_facility_type_bar_chart.vl.json" },
+            { id: "student_need_bar_chart", spec: "chart_05_student_need_bar_chart.vl.json" },
+            { id: "facility_density_grid_map", spec: "chart_06_facility_density_grid_map.vl.json" },
+            { id: "facility_density_by_category_map", spec: "chart_07_facility_density_by_category_map.vl.json" },
+            { id: "pedestrian_hotspot_map", spec: "chart_08_pedestrian_hotspot_map.vl.json" },
+            { id: "pedestrian_hour_line_chart", spec: "chart_09_pedestrian_hour_line_chart.vl.json" },
+            { id: "pedestrian_1pm_map", spec: "chart_10_pedestrian_1pm_map.vl.json" },
+            { id: "pedestrian_6pm_map", spec: "chart_11_pedestrian_6pm_map.vl.json" },
+            { id: "pedestrian_density_grid_map", spec: "chart_12_pedestrian_density_grid_map.vl.json" },
+            { id: "busy_facility_overlay_map", spec: "chart_13_busy_facility_overlay_map.vl.json" },
+            { id: "final_ranking_chart", spec: "chart_14_final_ranking_chart.vl.json" }
+        ];
+
+        charts.forEach(function (chart) {
+            vegaEmbed("#" + chart.id, chart.spec, {
+                actions: false,
+                renderer: "svg"
+            }).catch(function (error) {
+                const chartElement = document.getElementById(chart.id);
+                const message = error && error.message ? error.message : "Unknown error";
+
+                if (chartElement) {
+                    chartElement.innerHTML =
+                        "<p class=\"chart_error\"><strong>Unable to load " + chart.spec +
+                        "</strong><br>Check that this file exists in the same folder and that its data URLs are correct.<br>" +
+                        message + "</p>";
+                }
+
+                console.error(error);
+            });
+        });
+    </script>
+</body>
+</html>

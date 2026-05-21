@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Melbourne CBD",
+        "area_type": "CBD"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [144.9465, -37.8208],
+          [144.9735, -37.8208],
+          [144.9735, -37.8050],
+          [144.9465, -37.8050],
+          [144.9465, -37.8208]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Docklands",
+        "area_type": "Surrounding area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [144.9350, -37.8225],
+          [144.9465, -37.8225],
+          [144.9465, -37.8080],
+          [144.9350, -37.8080],
+          [144.9350, -37.8225]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carlton",
+        "area_type": "Surrounding area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [144.9530, -37.8050],
+          [144.9735, -37.8050],
+          [144.9735, -37.7935],
+          [144.9530, -37.7935],
+          [144.9530, -37.8050]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Southbank",
+        "area_type": "Surrounding area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [144.9510, -37.8290],
+          [144.9745, -37.8290],
+          [144.9745, -37.8208],
+          [144.9510, -37.8208],
+          [144.9510, -37.8290]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "East Melbourne",
+        "area_type": "Surrounding area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [144.9735, -37.8210],
+          [144.9875, -37.8210],
+          [144.9875, -37.8050],
+          [144.9735, -37.8050],
+          [144.9735, -37.8210]
+        ]]
+      }
+    }
+  ]
+}

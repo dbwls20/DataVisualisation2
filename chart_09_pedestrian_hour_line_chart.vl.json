@@ -1,0 +1,302 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 840,
+  "height": 340,
+  "background": "#ffffff",
+  "title": {
+    "text": "Average Pedestrian Activity by Hour",
+    "subtitle": "Reference lines connect the rhythm to student day moments: 9 AM, 1 PM, and 6 PM",
+    "anchor": "start",
+    "font": "Inter, Arial, sans-serif",
+    "fontSize": 20,
+    "subtitleFontSize": 12,
+    "color": "#2f3437",
+    "subtitleColor": "#667078",
+    "offset": 10
+  },
+  "data": {
+    "url": "pedestrian_activity_summary_april_2026_cleaned (1).csv"
+  },
+  "transform": [
+    {
+      "calculate": "toNumber(datum.hour)",
+      "as": "hour_num"
+    },
+    {
+      "calculate": "toNumber(datum.average_count)",
+      "as": "count_num"
+    },
+    {
+      "calculate": "'Average count'",
+      "as": "legend_item"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "area",
+        "color": "#b9d6ef",
+        "opacity": 0.38,
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "x": {
+          "field": "hour_num",
+          "type": "quantitative",
+          "title": "Hour of day",
+          "scale": {
+            "domain": [
+              0,
+              23
+            ]
+          },
+          "axis": {
+            "tickMinStep": 1
+          }
+        },
+        "y": {
+          "aggregate": "mean",
+          "field": "count_num",
+          "type": "quantitative",
+          "title": "Average pedestrian count"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3,
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "x": {
+          "field": "hour_num",
+          "type": "quantitative"
+        },
+        "y": {
+          "aggregate": "mean",
+          "field": "count_num",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "legend_item",
+          "type": "nominal",
+          "title": "Legend",
+          "scale": {
+            "domain": [
+              "Average count"
+            ],
+            "range": [
+              "#2E86C1"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "hour_num",
+            "type": "quantitative",
+            "title": "Hour"
+          },
+          {
+            "aggregate": "mean",
+            "field": "count_num",
+            "type": "quantitative",
+            "title": "Average count",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 55
+      },
+      "params": [
+        {
+          "name": "hover_hour",
+          "select": {
+            "type": "point",
+            "fields": [
+              "hour_num"
+            ],
+            "nearest": true,
+            "on": "mouseover",
+            "clear": "mouseout"
+          }
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "hour_num",
+          "type": "quantitative"
+        },
+        "y": {
+          "aggregate": "mean",
+          "field": "count_num",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "legend_item",
+          "type": "nominal",
+          "title": "Legend",
+          "scale": {
+            "domain": [
+              "Average count"
+            ],
+            "range": [
+              "#2E86C1"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "opacity": {
+          "condition": {
+            "param": "hover_hour",
+            "empty": false,
+            "value": 1
+          },
+          "value": 0.45
+        },
+        "size": {
+          "condition": {
+            "param": "hover_hour",
+            "empty": false,
+            "value": 150
+          },
+          "value": 55
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "param": "hover_hour",
+            "empty": false
+          }
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "color": "#D55E00",
+        "strokeWidth": 1.6
+      },
+      "encoding": {
+        "x": {
+          "field": "hour_num",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "hour": 9,
+            "label": "9 AM classes"
+          },
+          {
+            "hour": 13,
+            "label": "1 PM lunch"
+          },
+          {
+            "hour": 18,
+            "label": "6 PM evening"
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "stroke": "#5f686f",
+        "strokeDash": [
+          4,
+          4
+        ],
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "x": {
+          "field": "hour",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "hour": 9,
+            "label": "9 AM classes",
+            "y": 16
+          },
+          {
+            "hour": 13,
+            "label": "1 PM lunch",
+            "y": 34
+          },
+          {
+            "hour": 18,
+            "label": "6 PM evening",
+            "y": 52
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "dx": 5,
+        "fontSize": 11,
+        "color": "#384046"
+      },
+      "encoding": {
+        "x": {
+          "field": "hour",
+          "type": "quantitative"
+        },
+        "y": {
+          "value": 24
+        },
+        "text": {
+          "field": "label",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelColor": "#384046",
+      "titleColor": "#384046",
+      "gridColor": "#eef0f2",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleColor": "#384046",
+      "labelColor": "#384046",
+      "orient": "right",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "font": "Inter, Arial, sans-serif"
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

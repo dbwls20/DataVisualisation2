@@ -1,0 +1,201 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 840,
+  "height": 500,
+  "background": "#f7f7f3",
+  "title": {
+    "text": "Pedestrian Activity Grid Map",
+    "subtitle": "Each circle summarises nearby sensors in one grid cell; larger and darker purple circles show busier areas",
+    "anchor": "start",
+    "font": "Inter, Arial, sans-serif",
+    "fontSize": 20,
+    "subtitleFontSize": 12,
+    "color": "#2f3437",
+    "subtitleColor": "#667078",
+    "offset": 10
+  },
+  "projection": {
+    "type": "mercator",
+    "center": [
+      144.962,
+      -37.813
+    ],
+    "scale": 470000
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "melbourne_analysis_grid_0035.geojson",
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "filled": false,
+        "stroke": "#9ea8af",
+        "strokeWidth": 1.15,
+        "opacity": 0.95,
+        "clip": true
+      }
+    },
+    {
+      "data": {
+        "url": "pedestrian_density_heatmap_grid.csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.daily_total_sum)",
+          "as": "daily_total_num"
+        },
+        {
+          "filter": "datum.daily_total_num > 0"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "filled": true,
+        "stroke": "#ffffff",
+        "strokeWidth": 1.35,
+        "opacity": 0.82,
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon_center",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat_center",
+          "type": "quantitative"
+        },
+        "size": {
+          "field": "daily_total_num",
+          "type": "quantitative",
+          "title": "Avg daily/cell",
+          "scale": {
+            "domain": [
+              1,
+              135000
+            ],
+            "range": [
+              75,
+              2400
+            ]
+          },
+          "legend": {
+            "orient": "right",
+            "format": "~s"
+          }
+        },
+        "color": {
+          "field": "daily_total_num",
+          "type": "quantitative",
+          "title": "Avg daily/cell",
+          "scale": {
+            "domain": [
+              1,
+              135000
+            ],
+            "range": [
+              "#c9bddf",
+              "#6A5ACD",
+              "#3f1d5b"
+            ]
+          },
+          "legend": {
+            "orient": "right",
+            "format": "~s"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "cell_id",
+            "type": "nominal",
+            "title": "Grid cell"
+          },
+          {
+            "field": "precinct",
+            "type": "nominal",
+            "title": "Approx. area"
+          },
+          {
+            "field": "daily_total_num",
+            "type": "quantitative",
+            "title": "Avg daily total",
+            "format": ",.0f"
+          },
+          {
+            "field": "sensor_count",
+            "type": "quantitative",
+            "title": "Sensors in cell"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "pedestrian_density_heatmap_grid.csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.daily_total_sum)",
+          "as": "daily_total_num"
+        },
+        {
+          "filter": "datum.daily_total_num >= 50000"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#ffffff"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon_center",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat_center",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "daily_total_label",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelColor": "#5f686f",
+      "titleColor": "#384046",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleColor": "#384046",
+      "labelColor": "#384046",
+      "orient": "right",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "font": "Inter, Arial, sans-serif"
+    },
+    "font": "Inter, Arial, sans-serif"
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 840,
+  "height": 500,
+  "background": "#eef0f1",
+  "title": {
+    "text": "Busy Places and Free Facilities",
+    "subtitle": "Click a blue facility to highlight it; orange labels mark pressure areas where demand is high",
+    "anchor": "start",
+    "font": "Inter, Arial, sans-serif",
+    "fontSize": 20,
+    "subtitleFontSize": 12,
+    "color": "#2f3437",
+    "subtitleColor": "#667078",
+    "offset": 10
+  },
+  "projection": {
+    "type": "mercator",
+    "center": [
+      144.962,
+      -37.813
+    ],
+    "scale": 470000
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "melbourne_central_osm_roads.geojson",
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "filled": false,
+        "stroke": "#b8c0c6",
+        "strokeWidth": 2.9,
+        "opacity": 0.95,
+        "clip": true
+      }
+    },
+    {
+      "data": {
+        "url": "melbourne_central_osm_roads.geojson",
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "filled": false,
+        "stroke": "#8f9aa3",
+        "strokeWidth": 3.4,
+        "opacity": 0.7,
+        "clip": true
+      },
+      "transform": [
+        {
+          "filter": "datum.properties.road_class === 'major'"
+        }
+      ]
+    },
+    {
+      "data": {
+        "url": "melbourne_central_osm_roads.geojson",
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "filled": false,
+        "stroke": "#ffffff",
+        "strokeWidth": 1.45,
+        "opacity": 0.98,
+        "clip": true
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "name": "DOCKLANDS",
+            "longitude": 144.944,
+            "latitude": -37.8155
+          },
+          {
+            "name": "MELBOURNE",
+            "longitude": 144.963,
+            "latitude": -37.8132
+          },
+          {
+            "name": "CARLTON",
+            "longitude": 144.963,
+            "latitude": -37.8005
+          },
+          {
+            "name": "NORTH MELBOURNE",
+            "longitude": 144.946,
+            "latitude": -37.801
+          },
+          {
+            "name": "SOUTHBANK",
+            "longitude": 144.963,
+            "latitude": -37.824
+          },
+          {
+            "name": "EAST MELBOURNE",
+            "longitude": 144.982,
+            "latitude": -37.813
+          },
+          {
+            "name": "FITZROY",
+            "longitude": 144.979,
+            "latitude": -37.799
+          },
+          {
+            "name": "COLLINGWOOD",
+            "longitude": 144.988,
+            "latitude": -37.804
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "font": "Inter, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": "bold",
+        "color": "#727b82",
+        "opacity": 0.9
+      },
+      "encoding": {
+        "longitude": {
+          "field": "longitude",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "latitude",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "name",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "data": {
+        "url": "pedestrian_activity_summary_april_2026_cleaned (1).csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.average_daily_total)",
+          "as": "daily_total"
+        },
+        {
+          "calculate": "toNumber(datum.longitude)",
+          "as": "lon"
+        },
+        {
+          "calculate": "toNumber(datum.latitude)",
+          "as": "lat"
+        },
+        {
+          "calculate": "datum.lon < 144.952 && datum.lat < -37.812 ? 'Docklands' : datum.lat < -37.821 ? 'Southbank' : datum.lat > -37.805 && datum.lon < 144.975 ? 'Carlton' : datum.lon > 144.975 ? 'East Melbourne' : datum.lon < 144.958 ? 'Flagstaff / West CBD' : 'CBD Core'",
+          "as": "precinct_label"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "max",
+              "field": "daily_total",
+              "as": "average_daily_total"
+            }
+          ],
+          "groupby": [
+            "sensor_id",
+            "precinct_label",
+            "lon",
+            "lat"
+          ]
+        },
+        {
+          "calculate": "'Pedestrian activity'",
+          "as": "map_layer"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "filled": true,
+        "stroke": "#ffffff",
+        "strokeWidth": 1,
+        "opacity": 0.42,
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "map_layer",
+          "type": "nominal",
+          "title": "Legend",
+          "scale": {
+            "domain": [
+              "Pedestrian activity",
+              "Free facility",
+              "Potential support gap"
+            ],
+            "range": [
+              "#6A5ACD",
+              "#2E86C1",
+              "#D55E00"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "size": {
+          "field": "average_daily_total",
+          "type": "quantitative",
+          "title": "Avg daily total",
+          "scale": {
+            "range": [
+              40,
+              1500
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "precinct_label",
+            "type": "nominal",
+            "title": "Area"
+          },
+          {
+            "field": "average_daily_total",
+            "type": "quantitative",
+            "title": "Avg daily total",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "precinct_student_friendly_summary.csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.longitude)",
+          "as": "lon"
+        },
+        {
+          "calculate": "toNumber(datum.latitude)",
+          "as": "lat"
+        },
+        {
+          "calculate": "toNumber(datum.gap_score)",
+          "as": "gap_num"
+        },
+        {
+          "filter": "datum.gap_num >= 15"
+        },
+        {
+          "calculate": "'Potential support gap'",
+          "as": "map_layer"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "filled": false,
+        "strokeWidth": 3,
+        "strokeDash": [
+          6,
+          4
+        ],
+        "opacity": 0.95,
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "map_layer",
+          "type": "nominal",
+          "title": "Legend",
+          "scale": {
+            "domain": [
+              "Pedestrian activity",
+              "Free facility",
+              "Potential support gap"
+            ],
+            "range": [
+              "#6A5ACD",
+              "#2E86C1",
+              "#D55E00"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "size": {
+          "field": "gap_num",
+          "type": "quantitative",
+          "title": "Gap score",
+          "scale": {
+            "range": [
+              600,
+              1800
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "precinct",
+            "type": "nominal",
+            "title": "Area"
+          },
+          {
+            "field": "gap_score",
+            "type": "quantitative",
+            "title": "Gap score"
+          },
+          {
+            "field": "facility_count",
+            "type": "quantitative",
+            "title": "Facilities"
+          },
+          {
+            "field": "pedestrian_daily_total",
+            "type": "quantitative",
+            "title": "Pedestrian demand",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "precinct_student_friendly_summary.csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.longitude)",
+          "as": "lon"
+        },
+        {
+          "calculate": "toNumber(datum.latitude)",
+          "as": "lat"
+        },
+        {
+          "calculate": "toNumber(datum.gap_score)",
+          "as": "gap_num"
+        },
+        {
+          "filter": "datum.gap_num >= 15"
+        },
+        {
+          "calculate": "datum.precinct + ': pressure gap'",
+          "as": "gap_label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "dx": 16,
+        "dy": -12,
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "color": "#D55E00"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "gap_label",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "precinct",
+            "type": "nominal",
+            "title": "Area"
+          },
+          {
+            "field": "gap_num",
+            "type": "quantitative",
+            "title": "Gap score"
+          },
+          {
+            "field": "facility_count",
+            "type": "quantitative",
+            "title": "Facilities"
+          },
+          {
+            "field": "pedestrian_daily_total",
+            "type": "quantitative",
+            "title": "Pedestrian demand",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "student_free_facilities_nearest_pedestrian.csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.longitude)",
+          "as": "lon"
+        },
+        {
+          "calculate": "toNumber(datum.latitude)",
+          "as": "lat"
+        },
+        {
+          "calculate": "'Free facility'",
+          "as": "map_layer"
+        }
+      ],
+      "params": [
+        {
+          "name": "facility_pick",
+          "select": {
+            "type": "point",
+            "fields": [
+              "facility_id"
+            ],
+            "on": "click",
+            "clear": "dblclick"
+          }
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "filled": true,
+        "stroke": "#ffffff",
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "map_layer",
+          "type": "nominal",
+          "title": "Legend",
+          "scale": {
+            "domain": [
+              "Pedestrian activity",
+              "Free facility",
+              "Potential support gap"
+            ],
+            "range": [
+              "#6A5ACD",
+              "#2E86C1",
+              "#D55E00"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "size": {
+          "condition": {
+            "param": "facility_pick",
+            "value": 105
+          },
+          "value": 52
+        },
+        "opacity": {
+          "condition": {
+            "param": "facility_pick",
+            "value": 0.98
+          },
+          "value": 0.34
+        },
+        "strokeWidth": {
+          "condition": {
+            "param": "facility_pick",
+            "value": 2.2
+          },
+          "value": 1.1
+        },
+        "tooltip": [
+          {
+            "field": "facility_name",
+            "type": "nominal",
+            "title": "Facility"
+          },
+          {
+            "field": "facility_type",
+            "type": "nominal",
+            "title": "Type"
+          },
+          {
+            "field": "student_need_category",
+            "type": "nominal",
+            "title": "Student need"
+          },
+          {
+            "field": "nearest_sensor_area",
+            "type": "nominal",
+            "title": "Nearest pedestrian area"
+          },
+          {
+            "field": "nearest_pedestrian_daily_total",
+            "type": "quantitative",
+            "title": "Nearest avg daily total",
+            "format": ",.0f"
+          },
+          {
+            "field": "nearest_sensor_distance_m",
+            "type": "quantitative",
+            "title": "Nearest sensor distance (m)",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelColor": "#5f686f",
+      "titleColor": "#384046",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleColor": "#384046",
+      "labelColor": "#384046",
+      "orient": "right",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "font": "Inter, Arial, sans-serif"
+    },
+    "font": "Inter, Arial, sans-serif"
+  }
+}

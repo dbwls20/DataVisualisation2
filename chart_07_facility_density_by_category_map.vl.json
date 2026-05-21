@@ -1,0 +1,185 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "facility_category_heatmap_grid.csv"
+  },
+  "background": "#ffffff",
+  "title": {
+    "text": "Facility Need Grid Maps",
+    "subtitle": "The shared size scale keeps water, basic need, and study/rest clusters directly comparable",
+    "anchor": "start",
+    "font": "Inter, Arial, sans-serif",
+    "fontSize": 20,
+    "subtitleFontSize": 12,
+    "color": "#2f3437",
+    "subtitleColor": "#667078",
+    "offset": 10
+  },
+  "facet": {
+    "column": {
+      "field": "student_need_category",
+      "type": "nominal",
+      "title": null,
+      "sort": [
+        "water",
+        "basic_need",
+        "study_rest"
+      ],
+      "header": {
+        "labelFont": "Inter, Arial, sans-serif",
+        "labelFontSize": 13,
+        "labelColor": "#384046"
+      }
+    }
+  },
+  "spec": {
+    "width": 255,
+    "height": 320,
+    "projection": {
+      "type": "mercator",
+      "center": [
+        144.962,
+        -37.813
+      ],
+      "scale": 470000
+    },
+    "layer": [
+      {
+        "data": {
+          "url": "melbourne_analysis_grid_003.geojson",
+          "format": {
+            "type": "json",
+            "property": "features"
+          }
+        },
+        "mark": {
+          "type": "geoshape",
+          "filled": false,
+          "stroke": "#9ea8af",
+          "strokeWidth": 1.15,
+          "opacity": 0.95,
+          "clip": true
+        }
+      },
+      {
+        "transform": [
+          {
+            "calculate": "toNumber(datum.facility_count)",
+            "as": "facility_count_num"
+          },
+          {
+            "filter": "datum.facility_count_num > 0"
+          }
+        ],
+        "mark": {
+          "type": "circle",
+          "filled": true,
+          "stroke": "#ffffff",
+          "strokeWidth": 1.05,
+          "opacity": 0.86,
+          "clip": true
+        },
+        "encoding": {
+          "longitude": {
+            "field": "lon_center",
+            "type": "quantitative"
+          },
+          "latitude": {
+            "field": "lat_center",
+            "type": "quantitative"
+          },
+          "size": {
+            "field": "facility_count_num",
+            "type": "quantitative",
+            "title": "Facilities/cell",
+            "scale": {
+              "domain": [
+                1,
+                12
+              ],
+              "range": [
+                40,
+                900
+              ]
+            },
+            "legend": {
+              "orient": "right"
+            }
+          },
+          "color": {
+            "field": "student_need_category",
+            "type": "nominal",
+            "title": "Student need",
+            "scale": {
+              "domain": [
+                "water",
+                "basic_need",
+                "study_rest"
+              ],
+              "range": [
+                "#2E86C1",
+                "#E07A5F",
+                "#3D9970"
+              ]
+            },
+            "legend": {
+              "orient": "right"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "student_need_category",
+              "type": "nominal",
+              "title": "Student need"
+            },
+            {
+              "field": "precinct",
+              "type": "nominal",
+              "title": "Approx. area"
+            },
+            {
+              "field": "facility_count_num",
+              "type": "quantitative",
+              "title": "Facilities"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "resolve": {
+    "scale": {
+      "color": "shared",
+      "size": "shared"
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelColor": "#5f686f",
+      "titleColor": "#384046",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleColor": "#384046",
+      "labelColor": "#384046",
+      "orient": "right",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "font": "Inter, Arial, sans-serif"
+    },
+    "font": "Inter, Arial, sans-serif"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 840,
+  "height": 500,
+  "background": "#f7f7f3",
+  "title": {
+    "text": "Facility Density Grid Map",
+    "subtitle": "Each visible circle represents one grid cell; larger and darker blue circles mark stronger facility clusters",
+    "anchor": "start",
+    "font": "Inter, Arial, sans-serif",
+    "fontSize": 20,
+    "subtitleFontSize": 12,
+    "color": "#2f3437",
+    "subtitleColor": "#667078",
+    "offset": 10
+  },
+  "projection": {
+    "type": "mercator",
+    "center": [
+      144.962,
+      -37.813
+    ],
+    "scale": 470000
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "melbourne_analysis_grid_0035.geojson",
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "filled": false,
+        "stroke": "#9ea8af",
+        "strokeWidth": 1.15,
+        "opacity": 0.95,
+        "clip": true
+      }
+    },
+    {
+      "data": {
+        "url": "facility_density_heatmap_grid.csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.facility_count)",
+          "as": "facility_count_num"
+        },
+        {
+          "filter": "datum.facility_count_num > 0"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "filled": true,
+        "stroke": "#ffffff",
+        "strokeWidth": 1.35,
+        "opacity": 0.86,
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon_center",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat_center",
+          "type": "quantitative"
+        },
+        "size": {
+          "field": "facility_count_num",
+          "type": "quantitative",
+          "title": "Facilities/cell",
+          "scale": {
+            "domain": [
+              1,
+              13
+            ],
+            "range": [
+              65,
+              1750
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "color": {
+          "field": "facility_count_num",
+          "type": "quantitative",
+          "title": "Facilities/cell",
+          "scale": {
+            "domain": [
+              1,
+              13
+            ],
+            "range": [
+              "#9cc9df",
+              "#2E86C1",
+              "#0b4f80"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "cell_id",
+            "type": "nominal",
+            "title": "Grid cell"
+          },
+          {
+            "field": "precinct",
+            "type": "nominal",
+            "title": "Approx. area"
+          },
+          {
+            "field": "facility_count_num",
+            "type": "quantitative",
+            "title": "Facilities"
+          },
+          {
+            "field": "water_count",
+            "type": "quantitative",
+            "title": "Water"
+          },
+          {
+            "field": "basic_need_count",
+            "type": "quantitative",
+            "title": "Toilets/basic need"
+          },
+          {
+            "field": "study_rest_count",
+            "type": "quantitative",
+            "title": "Study/rest"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "facility_density_heatmap_grid.csv"
+      },
+      "transform": [
+        {
+          "calculate": "toNumber(datum.facility_count)",
+          "as": "facility_count_num"
+        },
+        {
+          "filter": "datum.facility_count_num >= 8"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#ffffff"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon_center",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat_center",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "facility_count_num",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelColor": "#5f686f",
+      "titleColor": "#384046",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleColor": "#384046",
+      "labelColor": "#384046",
+      "orient": "right",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "font": "Inter, Arial, sans-serif"
+    },
+    "font": "Inter, Arial, sans-serif"
+  }
+}

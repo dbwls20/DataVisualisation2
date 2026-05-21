@@ -1,0 +1,7 @@
+precinct,longitude,latitude,facility_count,water_count,toilet_count,study_count,sensor_count,pedestrian_daily_total,gap_score,student_friendly_score,support_level
+CBD Core,144.963,-37.813,99,68,24,7,53,700881,21,89,Strong support
+Carlton,144.963,-37.801,125,98,23,4,14,42093,0,89,Strong support
+Southbank,144.963,-37.824,58,42,13,3,4,30174,2,61,Mixed support
+Docklands,144.944,-37.816,58,51,6,1,10,39426,3,54,Mixed support
+East Melbourne,144.981,-37.813,29,24,4,1,0,0,0,44,Mixed support
+Flagstaff / West CBD,144.954,-37.809,23,19,4,0,15,126285,15,27,Pressure area

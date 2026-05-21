@@ -1,0 +1,203 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 380,
+  "height": 300,
+  "background": "#ffffff",
+  "title": {
+    "text": "Facility Count by Type",
+    "subtitle": "Lollipop marks show the strong imbalance between drinking fountains, toilets, and study places",
+    "anchor": "start",
+    "font": "Inter, Arial, sans-serif",
+    "fontSize": 18,
+    "subtitleFontSize": 12,
+    "color": "#2f3437",
+    "subtitleColor": "#667078",
+    "offset": 10
+  },
+  "data": {
+    "url": "student_free_facilities_map_ready_v4 (1).csv"
+  },
+  "transform": [
+    {
+      "aggregate": [
+        {
+          "op": "count",
+          "as": "facility_count"
+        }
+      ],
+      "groupby": [
+        "facility_type"
+      ]
+    },
+    {
+      "calculate": "0",
+      "as": "zero"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 4,
+        "opacity": 0.55
+      },
+      "encoding": {
+        "y": {
+          "field": "facility_type",
+          "type": "nominal",
+          "sort": "-x",
+          "title": null
+        },
+        "x": {
+          "field": "zero",
+          "type": "quantitative",
+          "title": "Number of facilities",
+          "scale": {
+            "domain": [
+              0,
+              320
+            ]
+          }
+        },
+        "x2": {
+          "field": "facility_count"
+        },
+        "color": {
+          "field": "facility_type",
+          "type": "nominal",
+          "title": "Facility type",
+          "scale": {
+            "domain": [
+              "drinking_fountain",
+              "toilet",
+              "study_place"
+            ],
+            "range": [
+              "#2E86C1",
+              "#E07A5F",
+              "#3D9970"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "filled": true,
+        "size": 210,
+        "stroke": "#ffffff",
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "y": {
+          "field": "facility_type",
+          "type": "nominal",
+          "sort": "-x",
+          "title": null
+        },
+        "x": {
+          "field": "facility_count",
+          "type": "quantitative",
+          "title": "Number of facilities",
+          "scale": {
+            "domain": [
+              0,
+              320
+            ]
+          }
+        },
+        "color": {
+          "field": "facility_type",
+          "type": "nominal",
+          "title": "Facility type",
+          "scale": {
+            "domain": [
+              "drinking_fountain",
+              "toilet",
+              "study_place"
+            ],
+            "range": [
+              "#2E86C1",
+              "#E07A5F",
+              "#3D9970"
+            ]
+          },
+          "legend": {
+            "orient": "right"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "facility_type",
+            "type": "nominal",
+            "title": "Facility type"
+          },
+          {
+            "field": "facility_count",
+            "type": "quantitative",
+            "title": "Facilities"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 10,
+        "color": "#2f3437",
+        "fontSize": 12
+      },
+      "encoding": {
+        "y": {
+          "field": "facility_type",
+          "type": "nominal",
+          "sort": "-x",
+          "title": null
+        },
+        "x": {
+          "field": "facility_count",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              320
+            ]
+          }
+        },
+        "text": {
+          "field": "facility_count",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelColor": "#384046",
+      "titleColor": "#384046",
+      "gridColor": "#eef0f2",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleColor": "#384046",
+      "labelColor": "#384046",
+      "orient": "right",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "font": "Inter, Arial, sans-serif"
+  }
+}

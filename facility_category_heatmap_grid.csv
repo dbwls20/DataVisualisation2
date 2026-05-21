@@ -1,0 +1,1126 @@
+cell_id,col,row,lon_min,lon_max,lat_min,lat_max,lon_center,lat_center,precinct,student_need_category,facility_count,has_facilities
+R1_C1,1,1,144.922,144.925,-37.834,-37.831,144.9235,-37.8325,Docklands,water,0,No facilities
+R1_C1,1,1,144.922,144.925,-37.834,-37.831,144.9235,-37.8325,Docklands,basic_need,0,No facilities
+R1_C1,1,1,144.922,144.925,-37.834,-37.831,144.9235,-37.8325,Docklands,study_rest,0,No facilities
+R1_C2,2,1,144.925,144.928,-37.834,-37.831,144.9265,-37.8325,Docklands,water,0,No facilities
+R1_C2,2,1,144.925,144.928,-37.834,-37.831,144.9265,-37.8325,Docklands,basic_need,0,No facilities
+R1_C2,2,1,144.925,144.928,-37.834,-37.831,144.9265,-37.8325,Docklands,study_rest,0,No facilities
+R1_C3,3,1,144.928,144.931,-37.834,-37.831,144.9295,-37.8325,Docklands,water,0,No facilities
+R1_C3,3,1,144.928,144.931,-37.834,-37.831,144.9295,-37.8325,Docklands,basic_need,0,No facilities
+R1_C3,3,1,144.928,144.931,-37.834,-37.831,144.9295,-37.8325,Docklands,study_rest,0,No facilities
+R1_C4,4,1,144.931,144.934,-37.834,-37.831,144.9325,-37.8325,Docklands,water,0,No facilities
+R1_C4,4,1,144.931,144.934,-37.834,-37.831,144.9325,-37.8325,Docklands,basic_need,0,No facilities
+R1_C4,4,1,144.931,144.934,-37.834,-37.831,144.9325,-37.8325,Docklands,study_rest,0,No facilities
+R1_C5,5,1,144.934,144.937,-37.834,-37.831,144.9355,-37.8325,Docklands,water,0,No facilities
+R1_C5,5,1,144.934,144.937,-37.834,-37.831,144.9355,-37.8325,Docklands,basic_need,0,No facilities
+R1_C5,5,1,144.934,144.937,-37.834,-37.831,144.9355,-37.8325,Docklands,study_rest,0,No facilities
+R1_C6,6,1,144.937,144.94,-37.834,-37.831,144.9385,-37.8325,Docklands,water,0,No facilities
+R1_C6,6,1,144.937,144.94,-37.834,-37.831,144.9385,-37.8325,Docklands,basic_need,0,No facilities
+R1_C6,6,1,144.937,144.94,-37.834,-37.831,144.9385,-37.8325,Docklands,study_rest,0,No facilities
+R1_C7,7,1,144.94,144.943,-37.834,-37.831,144.9415,-37.8325,Docklands,water,0,No facilities
+R1_C7,7,1,144.94,144.943,-37.834,-37.831,144.9415,-37.8325,Docklands,basic_need,0,No facilities
+R1_C7,7,1,144.94,144.943,-37.834,-37.831,144.9415,-37.8325,Docklands,study_rest,0,No facilities
+R1_C8,8,1,144.943,144.946,-37.834,-37.831,144.9445,-37.8325,Docklands,water,0,No facilities
+R1_C8,8,1,144.943,144.946,-37.834,-37.831,144.9445,-37.8325,Docklands,basic_need,0,No facilities
+R1_C8,8,1,144.943,144.946,-37.834,-37.831,144.9445,-37.8325,Docklands,study_rest,0,No facilities
+R1_C9,9,1,144.946,144.949,-37.834,-37.831,144.9475,-37.8325,Docklands,water,0,No facilities
+R1_C9,9,1,144.946,144.949,-37.834,-37.831,144.9475,-37.8325,Docklands,basic_need,0,No facilities
+R1_C9,9,1,144.946,144.949,-37.834,-37.831,144.9475,-37.8325,Docklands,study_rest,0,No facilities
+R1_C10,10,1,144.949,144.952,-37.834,-37.831,144.9505,-37.8325,Docklands,water,0,No facilities
+R1_C10,10,1,144.949,144.952,-37.834,-37.831,144.9505,-37.8325,Docklands,basic_need,0,No facilities
+R1_C10,10,1,144.949,144.952,-37.834,-37.831,144.9505,-37.8325,Docklands,study_rest,0,No facilities
+R1_C11,11,1,144.952,144.955,-37.834,-37.831,144.9535,-37.8325,Southbank,water,0,No facilities
+R1_C11,11,1,144.952,144.955,-37.834,-37.831,144.9535,-37.8325,Southbank,basic_need,0,No facilities
+R1_C11,11,1,144.952,144.955,-37.834,-37.831,144.9535,-37.8325,Southbank,study_rest,0,No facilities
+R1_C12,12,1,144.955,144.958,-37.834,-37.831,144.9565,-37.8325,Southbank,water,0,No facilities
+R1_C12,12,1,144.955,144.958,-37.834,-37.831,144.9565,-37.8325,Southbank,basic_need,0,No facilities
+R1_C12,12,1,144.955,144.958,-37.834,-37.831,144.9565,-37.8325,Southbank,study_rest,0,No facilities
+R1_C13,13,1,144.958,144.961,-37.834,-37.831,144.9595,-37.8325,Southbank,water,0,No facilities
+R1_C13,13,1,144.958,144.961,-37.834,-37.831,144.9595,-37.8325,Southbank,basic_need,0,No facilities
+R1_C13,13,1,144.958,144.961,-37.834,-37.831,144.9595,-37.8325,Southbank,study_rest,0,No facilities
+R1_C14,14,1,144.961,144.964,-37.834,-37.831,144.9625,-37.8325,Southbank,water,0,No facilities
+R1_C14,14,1,144.961,144.964,-37.834,-37.831,144.9625,-37.8325,Southbank,basic_need,0,No facilities
+R1_C14,14,1,144.961,144.964,-37.834,-37.831,144.9625,-37.8325,Southbank,study_rest,0,No facilities
+R1_C15,15,1,144.964,144.967,-37.834,-37.831,144.9655,-37.8325,Southbank,water,0,No facilities
+R1_C15,15,1,144.964,144.967,-37.834,-37.831,144.9655,-37.8325,Southbank,basic_need,0,No facilities
+R1_C15,15,1,144.964,144.967,-37.834,-37.831,144.9655,-37.8325,Southbank,study_rest,0,No facilities
+R1_C16,16,1,144.967,144.97,-37.834,-37.831,144.9685,-37.8325,Southbank,water,0,No facilities
+R1_C16,16,1,144.967,144.97,-37.834,-37.831,144.9685,-37.8325,Southbank,basic_need,0,No facilities
+R1_C16,16,1,144.967,144.97,-37.834,-37.831,144.9685,-37.8325,Southbank,study_rest,0,No facilities
+R1_C17,17,1,144.97,144.973,-37.834,-37.831,144.9715,-37.8325,Southbank,water,1,Has facilities
+R1_C17,17,1,144.97,144.973,-37.834,-37.831,144.9715,-37.8325,Southbank,basic_need,0,No facilities
+R1_C17,17,1,144.97,144.973,-37.834,-37.831,144.9715,-37.8325,Southbank,study_rest,0,No facilities
+R1_C18,18,1,144.973,144.976,-37.834,-37.831,144.9745,-37.8325,Southbank,water,2,Has facilities
+R1_C18,18,1,144.973,144.976,-37.834,-37.831,144.9745,-37.8325,Southbank,basic_need,0,No facilities
+R1_C18,18,1,144.973,144.976,-37.834,-37.831,144.9745,-37.8325,Southbank,study_rest,0,No facilities
+R1_C19,19,1,144.976,144.979,-37.834,-37.831,144.9775,-37.8325,Southbank,water,0,No facilities
+R1_C19,19,1,144.976,144.979,-37.834,-37.831,144.9775,-37.8325,Southbank,basic_need,0,No facilities
+R1_C19,19,1,144.976,144.979,-37.834,-37.831,144.9775,-37.8325,Southbank,study_rest,0,No facilities
+R1_C20,20,1,144.979,144.982,-37.834,-37.831,144.9805,-37.8325,Southbank,water,1,Has facilities
+R1_C20,20,1,144.979,144.982,-37.834,-37.831,144.9805,-37.8325,Southbank,basic_need,1,Has facilities
+R1_C20,20,1,144.979,144.982,-37.834,-37.831,144.9805,-37.8325,Southbank,study_rest,0,No facilities
+R1_C21,21,1,144.982,144.985,-37.834,-37.831,144.9835,-37.8325,Southbank,water,1,Has facilities
+R1_C21,21,1,144.982,144.985,-37.834,-37.831,144.9835,-37.8325,Southbank,basic_need,0,No facilities
+R1_C21,21,1,144.982,144.985,-37.834,-37.831,144.9835,-37.8325,Southbank,study_rest,0,No facilities
+R1_C22,22,1,144.985,144.988,-37.834,-37.831,144.9865,-37.8325,Southbank,water,0,No facilities
+R1_C22,22,1,144.985,144.988,-37.834,-37.831,144.9865,-37.8325,Southbank,basic_need,0,No facilities
+R1_C22,22,1,144.985,144.988,-37.834,-37.831,144.9865,-37.8325,Southbank,study_rest,0,No facilities
+R1_C23,23,1,144.988,144.991,-37.834,-37.831,144.9895,-37.8325,Southbank,water,0,No facilities
+R1_C23,23,1,144.988,144.991,-37.834,-37.831,144.9895,-37.8325,Southbank,basic_need,0,No facilities
+R1_C23,23,1,144.988,144.991,-37.834,-37.831,144.9895,-37.8325,Southbank,study_rest,0,No facilities
+R1_C24,24,1,144.991,144.994,-37.834,-37.831,144.9925,-37.8325,Southbank,water,0,No facilities
+R1_C24,24,1,144.991,144.994,-37.834,-37.831,144.9925,-37.8325,Southbank,basic_need,0,No facilities
+R1_C24,24,1,144.991,144.994,-37.834,-37.831,144.9925,-37.8325,Southbank,study_rest,0,No facilities
+R1_C25,25,1,144.994,144.996,-37.834,-37.831,144.995,-37.8325,Southbank,water,0,No facilities
+R1_C25,25,1,144.994,144.996,-37.834,-37.831,144.995,-37.8325,Southbank,basic_need,0,No facilities
+R1_C25,25,1,144.994,144.996,-37.834,-37.831,144.995,-37.8325,Southbank,study_rest,0,No facilities
+R2_C1,1,2,144.922,144.925,-37.831,-37.828,144.9235,-37.8295,Docklands,water,0,No facilities
+R2_C1,1,2,144.922,144.925,-37.831,-37.828,144.9235,-37.8295,Docklands,basic_need,0,No facilities
+R2_C1,1,2,144.922,144.925,-37.831,-37.828,144.9235,-37.8295,Docklands,study_rest,0,No facilities
+R2_C2,2,2,144.925,144.928,-37.831,-37.828,144.9265,-37.8295,Docklands,water,0,No facilities
+R2_C2,2,2,144.925,144.928,-37.831,-37.828,144.9265,-37.8295,Docklands,basic_need,0,No facilities
+R2_C2,2,2,144.925,144.928,-37.831,-37.828,144.9265,-37.8295,Docklands,study_rest,0,No facilities
+R2_C3,3,2,144.928,144.931,-37.831,-37.828,144.9295,-37.8295,Docklands,water,0,No facilities
+R2_C3,3,2,144.928,144.931,-37.831,-37.828,144.9295,-37.8295,Docklands,basic_need,0,No facilities
+R2_C3,3,2,144.928,144.931,-37.831,-37.828,144.9295,-37.8295,Docklands,study_rest,0,No facilities
+R2_C4,4,2,144.931,144.934,-37.831,-37.828,144.9325,-37.8295,Docklands,water,0,No facilities
+R2_C4,4,2,144.931,144.934,-37.831,-37.828,144.9325,-37.8295,Docklands,basic_need,0,No facilities
+R2_C4,4,2,144.931,144.934,-37.831,-37.828,144.9325,-37.8295,Docklands,study_rest,0,No facilities
+R2_C5,5,2,144.934,144.937,-37.831,-37.828,144.9355,-37.8295,Docklands,water,0,No facilities
+R2_C5,5,2,144.934,144.937,-37.831,-37.828,144.9355,-37.8295,Docklands,basic_need,0,No facilities
+R2_C5,5,2,144.934,144.937,-37.831,-37.828,144.9355,-37.8295,Docklands,study_rest,0,No facilities
+R2_C6,6,2,144.937,144.94,-37.831,-37.828,144.9385,-37.8295,Docklands,water,0,No facilities
+R2_C6,6,2,144.937,144.94,-37.831,-37.828,144.9385,-37.8295,Docklands,basic_need,0,No facilities
+R2_C6,6,2,144.937,144.94,-37.831,-37.828,144.9385,-37.8295,Docklands,study_rest,0,No facilities
+R2_C7,7,2,144.94,144.943,-37.831,-37.828,144.9415,-37.8295,Docklands,water,0,No facilities
+R2_C7,7,2,144.94,144.943,-37.831,-37.828,144.9415,-37.8295,Docklands,basic_need,0,No facilities
+R2_C7,7,2,144.94,144.943,-37.831,-37.828,144.9415,-37.8295,Docklands,study_rest,0,No facilities
+R2_C8,8,2,144.943,144.946,-37.831,-37.828,144.9445,-37.8295,Docklands,water,0,No facilities
+R2_C8,8,2,144.943,144.946,-37.831,-37.828,144.9445,-37.8295,Docklands,basic_need,0,No facilities
+R2_C8,8,2,144.943,144.946,-37.831,-37.828,144.9445,-37.8295,Docklands,study_rest,0,No facilities
+R2_C9,9,2,144.946,144.949,-37.831,-37.828,144.9475,-37.8295,Docklands,water,0,No facilities
+R2_C9,9,2,144.946,144.949,-37.831,-37.828,144.9475,-37.8295,Docklands,basic_need,0,No facilities
+R2_C9,9,2,144.946,144.949,-37.831,-37.828,144.9475,-37.8295,Docklands,study_rest,0,No facilities
+R2_C10,10,2,144.949,144.952,-37.831,-37.828,144.9505,-37.8295,Docklands,water,0,No facilities
+R2_C10,10,2,144.949,144.952,-37.831,-37.828,144.9505,-37.8295,Docklands,basic_need,0,No facilities
+R2_C10,10,2,144.949,144.952,-37.831,-37.828,144.9505,-37.8295,Docklands,study_rest,0,No facilities
+R2_C11,11,2,144.952,144.955,-37.831,-37.828,144.9535,-37.8295,Southbank,water,0,No facilities
+R2_C11,11,2,144.952,144.955,-37.831,-37.828,144.9535,-37.8295,Southbank,basic_need,0,No facilities
+R2_C11,11,2,144.952,144.955,-37.831,-37.828,144.9535,-37.8295,Southbank,study_rest,0,No facilities
+R2_C12,12,2,144.955,144.958,-37.831,-37.828,144.9565,-37.8295,Southbank,water,0,No facilities
+R2_C12,12,2,144.955,144.958,-37.831,-37.828,144.9565,-37.8295,Southbank,basic_need,0,No facilities
+R2_C12,12,2,144.955,144.958,-37.831,-37.828,144.9565,-37.8295,Southbank,study_rest,0,No facilities
+R2_C13,13,2,144.958,144.961,-37.831,-37.828,144.9595,-37.8295,Southbank,water,0,No facilities
+R2_C13,13,2,144.958,144.961,-37.831,-37.828,144.9595,-37.8295,Southbank,basic_need,0,No facilities
+R2_C13,13,2,144.958,144.961,-37.831,-37.828,144.9595,-37.8295,Southbank,study_rest,0,No facilities
+R2_C14,14,2,144.961,144.964,-37.831,-37.828,144.9625,-37.8295,Southbank,water,0,No facilities
+R2_C14,14,2,144.961,144.964,-37.831,-37.828,144.9625,-37.8295,Southbank,basic_need,0,No facilities
+R2_C14,14,2,144.961,144.964,-37.831,-37.828,144.9625,-37.8295,Southbank,study_rest,0,No facilities
+R2_C15,15,2,144.964,144.967,-37.831,-37.828,144.9655,-37.8295,Southbank,water,1,Has facilities
+R2_C15,15,2,144.964,144.967,-37.831,-37.828,144.9655,-37.8295,Southbank,basic_need,1,Has facilities
+R2_C15,15,2,144.964,144.967,-37.831,-37.828,144.9655,-37.8295,Southbank,study_rest,0,No facilities
+R2_C16,16,2,144.967,144.97,-37.831,-37.828,144.9685,-37.8295,Southbank,water,1,Has facilities
+R2_C16,16,2,144.967,144.97,-37.831,-37.828,144.9685,-37.8295,Southbank,basic_need,0,No facilities
+R2_C16,16,2,144.967,144.97,-37.831,-37.828,144.9685,-37.8295,Southbank,study_rest,0,No facilities
+R2_C17,17,2,144.97,144.973,-37.831,-37.828,144.9715,-37.8295,Southbank,water,1,Has facilities
+R2_C17,17,2,144.97,144.973,-37.831,-37.828,144.9715,-37.8295,Southbank,basic_need,0,No facilities
+R2_C17,17,2,144.97,144.973,-37.831,-37.828,144.9715,-37.8295,Southbank,study_rest,0,No facilities
+R2_C18,18,2,144.973,144.976,-37.831,-37.828,144.9745,-37.8295,Southbank,water,3,Has facilities
+R2_C18,18,2,144.973,144.976,-37.831,-37.828,144.9745,-37.8295,Southbank,basic_need,1,Has facilities
+R2_C18,18,2,144.973,144.976,-37.831,-37.828,144.9745,-37.8295,Southbank,study_rest,0,No facilities
+R2_C19,19,2,144.976,144.979,-37.831,-37.828,144.9775,-37.8295,Southbank,water,1,Has facilities
+R2_C19,19,2,144.976,144.979,-37.831,-37.828,144.9775,-37.8295,Southbank,basic_need,0,No facilities
+R2_C19,19,2,144.976,144.979,-37.831,-37.828,144.9775,-37.8295,Southbank,study_rest,0,No facilities
+R2_C20,20,2,144.979,144.982,-37.831,-37.828,144.9805,-37.8295,Southbank,water,0,No facilities
+R2_C20,20,2,144.979,144.982,-37.831,-37.828,144.9805,-37.8295,Southbank,basic_need,0,No facilities
+R2_C20,20,2,144.979,144.982,-37.831,-37.828,144.9805,-37.8295,Southbank,study_rest,0,No facilities
+R2_C21,21,2,144.982,144.985,-37.831,-37.828,144.9835,-37.8295,Southbank,water,1,Has facilities
+R2_C21,21,2,144.982,144.985,-37.831,-37.828,144.9835,-37.8295,Southbank,basic_need,0,No facilities
+R2_C21,21,2,144.982,144.985,-37.831,-37.828,144.9835,-37.8295,Southbank,study_rest,0,No facilities
+R2_C22,22,2,144.985,144.988,-37.831,-37.828,144.9865,-37.8295,Southbank,water,0,No facilities
+R2_C22,22,2,144.985,144.988,-37.831,-37.828,144.9865,-37.8295,Southbank,basic_need,0,No facilities
+R2_C22,22,2,144.985,144.988,-37.831,-37.828,144.9865,-37.8295,Southbank,study_rest,0,No facilities
+R2_C23,23,2,144.988,144.991,-37.831,-37.828,144.9895,-37.8295,Southbank,water,0,No facilities
+R2_C23,23,2,144.988,144.991,-37.831,-37.828,144.9895,-37.8295,Southbank,basic_need,0,No facilities
+R2_C23,23,2,144.988,144.991,-37.831,-37.828,144.9895,-37.8295,Southbank,study_rest,0,No facilities
+R2_C24,24,2,144.991,144.994,-37.831,-37.828,144.9925,-37.8295,Southbank,water,0,No facilities
+R2_C24,24,2,144.991,144.994,-37.831,-37.828,144.9925,-37.8295,Southbank,basic_need,0,No facilities
+R2_C24,24,2,144.991,144.994,-37.831,-37.828,144.9925,-37.8295,Southbank,study_rest,0,No facilities
+R2_C25,25,2,144.994,144.996,-37.831,-37.828,144.995,-37.8295,Southbank,water,0,No facilities
+R2_C25,25,2,144.994,144.996,-37.831,-37.828,144.995,-37.8295,Southbank,basic_need,0,No facilities
+R2_C25,25,2,144.994,144.996,-37.831,-37.828,144.995,-37.8295,Southbank,study_rest,0,No facilities
+R3_C1,1,3,144.922,144.925,-37.828,-37.825,144.9235,-37.8265,Docklands,water,0,No facilities
+R3_C1,1,3,144.922,144.925,-37.828,-37.825,144.9235,-37.8265,Docklands,basic_need,0,No facilities
+R3_C1,1,3,144.922,144.925,-37.828,-37.825,144.9235,-37.8265,Docklands,study_rest,0,No facilities
+R3_C2,2,3,144.925,144.928,-37.828,-37.825,144.9265,-37.8265,Docklands,water,0,No facilities
+R3_C2,2,3,144.925,144.928,-37.828,-37.825,144.9265,-37.8265,Docklands,basic_need,0,No facilities
+R3_C2,2,3,144.925,144.928,-37.828,-37.825,144.9265,-37.8265,Docklands,study_rest,0,No facilities
+R3_C3,3,3,144.928,144.931,-37.828,-37.825,144.9295,-37.8265,Docklands,water,0,No facilities
+R3_C3,3,3,144.928,144.931,-37.828,-37.825,144.9295,-37.8265,Docklands,basic_need,0,No facilities
+R3_C3,3,3,144.928,144.931,-37.828,-37.825,144.9295,-37.8265,Docklands,study_rest,0,No facilities
+R3_C4,4,3,144.931,144.934,-37.828,-37.825,144.9325,-37.8265,Docklands,water,0,No facilities
+R3_C4,4,3,144.931,144.934,-37.828,-37.825,144.9325,-37.8265,Docklands,basic_need,0,No facilities
+R3_C4,4,3,144.931,144.934,-37.828,-37.825,144.9325,-37.8265,Docklands,study_rest,0,No facilities
+R3_C5,5,3,144.934,144.937,-37.828,-37.825,144.9355,-37.8265,Docklands,water,0,No facilities
+R3_C5,5,3,144.934,144.937,-37.828,-37.825,144.9355,-37.8265,Docklands,basic_need,0,No facilities
+R3_C5,5,3,144.934,144.937,-37.828,-37.825,144.9355,-37.8265,Docklands,study_rest,0,No facilities
+R3_C6,6,3,144.937,144.94,-37.828,-37.825,144.9385,-37.8265,Docklands,water,0,No facilities
+R3_C6,6,3,144.937,144.94,-37.828,-37.825,144.9385,-37.8265,Docklands,basic_need,0,No facilities
+R3_C6,6,3,144.937,144.94,-37.828,-37.825,144.9385,-37.8265,Docklands,study_rest,0,No facilities
+R3_C7,7,3,144.94,144.943,-37.828,-37.825,144.9415,-37.8265,Docklands,water,0,No facilities
+R3_C7,7,3,144.94,144.943,-37.828,-37.825,144.9415,-37.8265,Docklands,basic_need,0,No facilities
+R3_C7,7,3,144.94,144.943,-37.828,-37.825,144.9415,-37.8265,Docklands,study_rest,0,No facilities
+R3_C8,8,3,144.943,144.946,-37.828,-37.825,144.9445,-37.8265,Docklands,water,0,No facilities
+R3_C8,8,3,144.943,144.946,-37.828,-37.825,144.9445,-37.8265,Docklands,basic_need,0,No facilities
+R3_C8,8,3,144.943,144.946,-37.828,-37.825,144.9445,-37.8265,Docklands,study_rest,0,No facilities
+R3_C9,9,3,144.946,144.949,-37.828,-37.825,144.9475,-37.8265,Docklands,water,0,No facilities
+R3_C9,9,3,144.946,144.949,-37.828,-37.825,144.9475,-37.8265,Docklands,basic_need,0,No facilities
+R3_C9,9,3,144.946,144.949,-37.828,-37.825,144.9475,-37.8265,Docklands,study_rest,0,No facilities
+R3_C10,10,3,144.949,144.952,-37.828,-37.825,144.9505,-37.8265,Docklands,water,0,No facilities
+R3_C10,10,3,144.949,144.952,-37.828,-37.825,144.9505,-37.8265,Docklands,basic_need,0,No facilities
+R3_C10,10,3,144.949,144.952,-37.828,-37.825,144.9505,-37.8265,Docklands,study_rest,0,No facilities
+R3_C11,11,3,144.952,144.955,-37.828,-37.825,144.9535,-37.8265,Southbank,water,0,No facilities
+R3_C11,11,3,144.952,144.955,-37.828,-37.825,144.9535,-37.8265,Southbank,basic_need,0,No facilities
+R3_C11,11,3,144.952,144.955,-37.828,-37.825,144.9535,-37.8265,Southbank,study_rest,0,No facilities
+R3_C12,12,3,144.955,144.958,-37.828,-37.825,144.9565,-37.8265,Southbank,water,0,No facilities
+R3_C12,12,3,144.955,144.958,-37.828,-37.825,144.9565,-37.8265,Southbank,basic_need,0,No facilities
+R3_C12,12,3,144.955,144.958,-37.828,-37.825,144.9565,-37.8265,Southbank,study_rest,0,No facilities
+R3_C13,13,3,144.958,144.961,-37.828,-37.825,144.9595,-37.8265,Southbank,water,1,Has facilities
+R3_C13,13,3,144.958,144.961,-37.828,-37.825,144.9595,-37.8265,Southbank,basic_need,0,No facilities
+R3_C13,13,3,144.958,144.961,-37.828,-37.825,144.9595,-37.8265,Southbank,study_rest,0,No facilities
+R3_C14,14,3,144.961,144.964,-37.828,-37.825,144.9625,-37.8265,Southbank,water,1,Has facilities
+R3_C14,14,3,144.961,144.964,-37.828,-37.825,144.9625,-37.8265,Southbank,basic_need,0,No facilities
+R3_C14,14,3,144.961,144.964,-37.828,-37.825,144.9625,-37.8265,Southbank,study_rest,0,No facilities
+R3_C15,15,3,144.964,144.967,-37.828,-37.825,144.9655,-37.8265,Southbank,water,0,No facilities
+R3_C15,15,3,144.964,144.967,-37.828,-37.825,144.9655,-37.8265,Southbank,basic_need,0,No facilities
+R3_C15,15,3,144.964,144.967,-37.828,-37.825,144.9655,-37.8265,Southbank,study_rest,0,No facilities
+R3_C16,16,3,144.967,144.97,-37.828,-37.825,144.9685,-37.8265,Southbank,water,1,Has facilities
+R3_C16,16,3,144.967,144.97,-37.828,-37.825,144.9685,-37.8265,Southbank,basic_need,0,No facilities
+R3_C16,16,3,144.967,144.97,-37.828,-37.825,144.9685,-37.8265,Southbank,study_rest,0,No facilities
+R3_C17,17,3,144.97,144.973,-37.828,-37.825,144.9715,-37.8265,Southbank,water,0,No facilities
+R3_C17,17,3,144.97,144.973,-37.828,-37.825,144.9715,-37.8265,Southbank,basic_need,0,No facilities
+R3_C17,17,3,144.97,144.973,-37.828,-37.825,144.9715,-37.8265,Southbank,study_rest,0,No facilities
+R3_C18,18,3,144.973,144.976,-37.828,-37.825,144.9745,-37.8265,Southbank,water,0,No facilities
+R3_C18,18,3,144.973,144.976,-37.828,-37.825,144.9745,-37.8265,Southbank,basic_need,1,Has facilities
+R3_C18,18,3,144.973,144.976,-37.828,-37.825,144.9745,-37.8265,Southbank,study_rest,0,No facilities
+R3_C19,19,3,144.976,144.979,-37.828,-37.825,144.9775,-37.8265,Southbank,water,1,Has facilities
+R3_C19,19,3,144.976,144.979,-37.828,-37.825,144.9775,-37.8265,Southbank,basic_need,0,No facilities
+R3_C19,19,3,144.976,144.979,-37.828,-37.825,144.9775,-37.8265,Southbank,study_rest,0,No facilities
+R3_C20,20,3,144.979,144.982,-37.828,-37.825,144.9805,-37.8265,Southbank,water,1,Has facilities
+R3_C20,20,3,144.979,144.982,-37.828,-37.825,144.9805,-37.8265,Southbank,basic_need,1,Has facilities
+R3_C20,20,3,144.979,144.982,-37.828,-37.825,144.9805,-37.8265,Southbank,study_rest,0,No facilities
+R3_C21,21,3,144.982,144.985,-37.828,-37.825,144.9835,-37.8265,Southbank,water,1,Has facilities
+R3_C21,21,3,144.982,144.985,-37.828,-37.825,144.9835,-37.8265,Southbank,basic_need,0,No facilities
+R3_C21,21,3,144.982,144.985,-37.828,-37.825,144.9835,-37.8265,Southbank,study_rest,0,No facilities
+R3_C22,22,3,144.985,144.988,-37.828,-37.825,144.9865,-37.8265,Southbank,water,1,Has facilities
+R3_C22,22,3,144.985,144.988,-37.828,-37.825,144.9865,-37.8265,Southbank,basic_need,0,No facilities
+R3_C22,22,3,144.985,144.988,-37.828,-37.825,144.9865,-37.8265,Southbank,study_rest,0,No facilities
+R3_C23,23,3,144.988,144.991,-37.828,-37.825,144.9895,-37.8265,Southbank,water,0,No facilities
+R3_C23,23,3,144.988,144.991,-37.828,-37.825,144.9895,-37.8265,Southbank,basic_need,0,No facilities
+R3_C23,23,3,144.988,144.991,-37.828,-37.825,144.9895,-37.8265,Southbank,study_rest,0,No facilities
+R3_C24,24,3,144.991,144.994,-37.828,-37.825,144.9925,-37.8265,Southbank,water,0,No facilities
+R3_C24,24,3,144.991,144.994,-37.828,-37.825,144.9925,-37.8265,Southbank,basic_need,0,No facilities
+R3_C24,24,3,144.991,144.994,-37.828,-37.825,144.9925,-37.8265,Southbank,study_rest,0,No facilities
+R3_C25,25,3,144.994,144.996,-37.828,-37.825,144.995,-37.8265,Southbank,water,0,No facilities
+R3_C25,25,3,144.994,144.996,-37.828,-37.825,144.995,-37.8265,Southbank,basic_need,0,No facilities
+R3_C25,25,3,144.994,144.996,-37.828,-37.825,144.995,-37.8265,Southbank,study_rest,0,No facilities
+R4_C1,1,4,144.922,144.925,-37.825,-37.822,144.9235,-37.8235,Docklands,water,0,No facilities
+R4_C1,1,4,144.922,144.925,-37.825,-37.822,144.9235,-37.8235,Docklands,basic_need,0,No facilities
+R4_C1,1,4,144.922,144.925,-37.825,-37.822,144.9235,-37.8235,Docklands,study_rest,0,No facilities
+R4_C2,2,4,144.925,144.928,-37.825,-37.822,144.9265,-37.8235,Docklands,water,0,No facilities
+R4_C2,2,4,144.925,144.928,-37.825,-37.822,144.9265,-37.8235,Docklands,basic_need,0,No facilities
+R4_C2,2,4,144.925,144.928,-37.825,-37.822,144.9265,-37.8235,Docklands,study_rest,0,No facilities
+R4_C3,3,4,144.928,144.931,-37.825,-37.822,144.9295,-37.8235,Docklands,water,0,No facilities
+R4_C3,3,4,144.928,144.931,-37.825,-37.822,144.9295,-37.8235,Docklands,basic_need,0,No facilities
+R4_C3,3,4,144.928,144.931,-37.825,-37.822,144.9295,-37.8235,Docklands,study_rest,0,No facilities
+R4_C4,4,4,144.931,144.934,-37.825,-37.822,144.9325,-37.8235,Docklands,water,0,No facilities
+R4_C4,4,4,144.931,144.934,-37.825,-37.822,144.9325,-37.8235,Docklands,basic_need,0,No facilities
+R4_C4,4,4,144.931,144.934,-37.825,-37.822,144.9325,-37.8235,Docklands,study_rest,0,No facilities
+R4_C5,5,4,144.934,144.937,-37.825,-37.822,144.9355,-37.8235,Docklands,water,1,Has facilities
+R4_C5,5,4,144.934,144.937,-37.825,-37.822,144.9355,-37.8235,Docklands,basic_need,0,No facilities
+R4_C5,5,4,144.934,144.937,-37.825,-37.822,144.9355,-37.8235,Docklands,study_rest,0,No facilities
+R4_C6,6,4,144.937,144.94,-37.825,-37.822,144.9385,-37.8235,Docklands,water,1,Has facilities
+R4_C6,6,4,144.937,144.94,-37.825,-37.822,144.9385,-37.8235,Docklands,basic_need,0,No facilities
+R4_C6,6,4,144.937,144.94,-37.825,-37.822,144.9385,-37.8235,Docklands,study_rest,0,No facilities
+R4_C7,7,4,144.94,144.943,-37.825,-37.822,144.9415,-37.8235,Docklands,water,2,Has facilities
+R4_C7,7,4,144.94,144.943,-37.825,-37.822,144.9415,-37.8235,Docklands,basic_need,1,Has facilities
+R4_C7,7,4,144.94,144.943,-37.825,-37.822,144.9415,-37.8235,Docklands,study_rest,0,No facilities
+R4_C8,8,4,144.943,144.946,-37.825,-37.822,144.9445,-37.8235,Docklands,water,2,Has facilities
+R4_C8,8,4,144.943,144.946,-37.825,-37.822,144.9445,-37.8235,Docklands,basic_need,0,No facilities
+R4_C8,8,4,144.943,144.946,-37.825,-37.822,144.9445,-37.8235,Docklands,study_rest,0,No facilities
+R4_C9,9,4,144.946,144.949,-37.825,-37.822,144.9475,-37.8235,Docklands,water,1,Has facilities
+R4_C9,9,4,144.946,144.949,-37.825,-37.822,144.9475,-37.8235,Docklands,basic_need,0,No facilities
+R4_C9,9,4,144.946,144.949,-37.825,-37.822,144.9475,-37.8235,Docklands,study_rest,1,Has facilities
+R4_C10,10,4,144.949,144.952,-37.825,-37.822,144.9505,-37.8235,Docklands,water,0,No facilities
+R4_C10,10,4,144.949,144.952,-37.825,-37.822,144.9505,-37.8235,Docklands,basic_need,0,No facilities
+R4_C10,10,4,144.949,144.952,-37.825,-37.822,144.9505,-37.8235,Docklands,study_rest,0,No facilities
+R4_C11,11,4,144.952,144.955,-37.825,-37.822,144.9535,-37.8235,Southbank,water,0,No facilities
+R4_C11,11,4,144.952,144.955,-37.825,-37.822,144.9535,-37.8235,Southbank,basic_need,0,No facilities
+R4_C11,11,4,144.952,144.955,-37.825,-37.822,144.9535,-37.8235,Southbank,study_rest,0,No facilities
+R4_C12,12,4,144.955,144.958,-37.825,-37.822,144.9565,-37.8235,Southbank,water,1,Has facilities
+R4_C12,12,4,144.955,144.958,-37.825,-37.822,144.9565,-37.8235,Southbank,basic_need,0,No facilities
+R4_C12,12,4,144.955,144.958,-37.825,-37.822,144.9565,-37.8235,Southbank,study_rest,0,No facilities
+R4_C13,13,4,144.958,144.961,-37.825,-37.822,144.9595,-37.8235,Southbank,water,0,No facilities
+R4_C13,13,4,144.958,144.961,-37.825,-37.822,144.9595,-37.8235,Southbank,basic_need,0,No facilities
+R4_C13,13,4,144.958,144.961,-37.825,-37.822,144.9595,-37.8235,Southbank,study_rest,0,No facilities
+R4_C14,14,4,144.961,144.964,-37.825,-37.822,144.9625,-37.8235,Southbank,water,0,No facilities
+R4_C14,14,4,144.961,144.964,-37.825,-37.822,144.9625,-37.8235,Southbank,basic_need,0,No facilities
+R4_C14,14,4,144.961,144.964,-37.825,-37.822,144.9625,-37.8235,Southbank,study_rest,0,No facilities
+R4_C15,15,4,144.964,144.967,-37.825,-37.822,144.9655,-37.8235,Southbank,water,0,No facilities
+R4_C15,15,4,144.964,144.967,-37.825,-37.822,144.9655,-37.8235,Southbank,basic_need,0,No facilities
+R4_C15,15,4,144.964,144.967,-37.825,-37.822,144.9655,-37.8235,Southbank,study_rest,0,No facilities
+R4_C16,16,4,144.967,144.97,-37.825,-37.822,144.9685,-37.8235,Southbank,water,0,No facilities
+R4_C16,16,4,144.967,144.97,-37.825,-37.822,144.9685,-37.8235,Southbank,basic_need,0,No facilities
+R4_C16,16,4,144.967,144.97,-37.825,-37.822,144.9685,-37.8235,Southbank,study_rest,3,Has facilities
+R4_C17,17,4,144.97,144.973,-37.825,-37.822,144.9715,-37.8235,Southbank,water,2,Has facilities
+R4_C17,17,4,144.97,144.973,-37.825,-37.822,144.9715,-37.8235,Southbank,basic_need,1,Has facilities
+R4_C17,17,4,144.97,144.973,-37.825,-37.822,144.9715,-37.8235,Southbank,study_rest,0,No facilities
+R4_C18,18,4,144.973,144.976,-37.825,-37.822,144.9745,-37.8235,Southbank,water,0,No facilities
+R4_C18,18,4,144.973,144.976,-37.825,-37.822,144.9745,-37.8235,Southbank,basic_need,1,Has facilities
+R4_C18,18,4,144.973,144.976,-37.825,-37.822,144.9745,-37.8235,Southbank,study_rest,0,No facilities
+R4_C19,19,4,144.976,144.979,-37.825,-37.822,144.9775,-37.8235,Southbank,water,2,Has facilities
+R4_C19,19,4,144.976,144.979,-37.825,-37.822,144.9775,-37.8235,Southbank,basic_need,0,No facilities
+R4_C19,19,4,144.976,144.979,-37.825,-37.822,144.9775,-37.8235,Southbank,study_rest,0,No facilities
+R4_C20,20,4,144.979,144.982,-37.825,-37.822,144.9805,-37.8235,Southbank,water,1,Has facilities
+R4_C20,20,4,144.979,144.982,-37.825,-37.822,144.9805,-37.8235,Southbank,basic_need,0,No facilities
+R4_C20,20,4,144.979,144.982,-37.825,-37.822,144.9805,-37.8235,Southbank,study_rest,0,No facilities
+R4_C21,21,4,144.982,144.985,-37.825,-37.822,144.9835,-37.8235,Southbank,water,0,No facilities
+R4_C21,21,4,144.982,144.985,-37.825,-37.822,144.9835,-37.8235,Southbank,basic_need,0,No facilities
+R4_C21,21,4,144.982,144.985,-37.825,-37.822,144.9835,-37.8235,Southbank,study_rest,0,No facilities
+R4_C22,22,4,144.985,144.988,-37.825,-37.822,144.9865,-37.8235,Southbank,water,0,No facilities
+R4_C22,22,4,144.985,144.988,-37.825,-37.822,144.9865,-37.8235,Southbank,basic_need,0,No facilities
+R4_C22,22,4,144.985,144.988,-37.825,-37.822,144.9865,-37.8235,Southbank,study_rest,0,No facilities
+R4_C23,23,4,144.988,144.991,-37.825,-37.822,144.9895,-37.8235,Southbank,water,0,No facilities
+R4_C23,23,4,144.988,144.991,-37.825,-37.822,144.9895,-37.8235,Southbank,basic_need,0,No facilities
+R4_C23,23,4,144.988,144.991,-37.825,-37.822,144.9895,-37.8235,Southbank,study_rest,0,No facilities
+R4_C24,24,4,144.991,144.994,-37.825,-37.822,144.9925,-37.8235,Southbank,water,0,No facilities
+R4_C24,24,4,144.991,144.994,-37.825,-37.822,144.9925,-37.8235,Southbank,basic_need,0,No facilities
+R4_C24,24,4,144.991,144.994,-37.825,-37.822,144.9925,-37.8235,Southbank,study_rest,0,No facilities
+R4_C25,25,4,144.994,144.996,-37.825,-37.822,144.995,-37.8235,Southbank,water,0,No facilities
+R4_C25,25,4,144.994,144.996,-37.825,-37.822,144.995,-37.8235,Southbank,basic_need,0,No facilities
+R4_C25,25,4,144.994,144.996,-37.825,-37.822,144.995,-37.8235,Southbank,study_rest,0,No facilities
+R5_C1,1,5,144.922,144.925,-37.822,-37.819,144.9235,-37.8205,Docklands,water,0,No facilities
+R5_C1,1,5,144.922,144.925,-37.822,-37.819,144.9235,-37.8205,Docklands,basic_need,0,No facilities
+R5_C1,1,5,144.922,144.925,-37.822,-37.819,144.9235,-37.8205,Docklands,study_rest,0,No facilities
+R5_C2,2,5,144.925,144.928,-37.822,-37.819,144.9265,-37.8205,Docklands,water,0,No facilities
+R5_C2,2,5,144.925,144.928,-37.822,-37.819,144.9265,-37.8205,Docklands,basic_need,0,No facilities
+R5_C2,2,5,144.925,144.928,-37.822,-37.819,144.9265,-37.8205,Docklands,study_rest,0,No facilities
+R5_C3,3,5,144.928,144.931,-37.822,-37.819,144.9295,-37.8205,Docklands,water,0,No facilities
+R5_C3,3,5,144.928,144.931,-37.822,-37.819,144.9295,-37.8205,Docklands,basic_need,0,No facilities
+R5_C3,3,5,144.928,144.931,-37.822,-37.819,144.9295,-37.8205,Docklands,study_rest,0,No facilities
+R5_C4,4,5,144.931,144.934,-37.822,-37.819,144.9325,-37.8205,Docklands,water,0,No facilities
+R5_C4,4,5,144.931,144.934,-37.822,-37.819,144.9325,-37.8205,Docklands,basic_need,0,No facilities
+R5_C4,4,5,144.931,144.934,-37.822,-37.819,144.9325,-37.8205,Docklands,study_rest,0,No facilities
+R5_C5,5,5,144.934,144.937,-37.822,-37.819,144.9355,-37.8205,Docklands,water,0,No facilities
+R5_C5,5,5,144.934,144.937,-37.822,-37.819,144.9355,-37.8205,Docklands,basic_need,0,No facilities
+R5_C5,5,5,144.934,144.937,-37.822,-37.819,144.9355,-37.8205,Docklands,study_rest,0,No facilities
+R5_C6,6,5,144.937,144.94,-37.822,-37.819,144.9385,-37.8205,Docklands,water,0,No facilities
+R5_C6,6,5,144.937,144.94,-37.822,-37.819,144.9385,-37.8205,Docklands,basic_need,1,Has facilities
+R5_C6,6,5,144.937,144.94,-37.822,-37.819,144.9385,-37.8205,Docklands,study_rest,0,No facilities
+R5_C7,7,5,144.94,144.943,-37.822,-37.819,144.9415,-37.8205,Docklands,water,7,Has facilities
+R5_C7,7,5,144.94,144.943,-37.822,-37.819,144.9415,-37.8205,Docklands,basic_need,0,No facilities
+R5_C7,7,5,144.94,144.943,-37.822,-37.819,144.9415,-37.8205,Docklands,study_rest,0,No facilities
+R5_C8,8,5,144.943,144.946,-37.822,-37.819,144.9445,-37.8205,Docklands,water,12,Has facilities
+R5_C8,8,5,144.943,144.946,-37.822,-37.819,144.9445,-37.8205,Docklands,basic_need,0,No facilities
+R5_C8,8,5,144.943,144.946,-37.822,-37.819,144.9445,-37.8205,Docklands,study_rest,0,No facilities
+R5_C9,9,5,144.946,144.949,-37.822,-37.819,144.9475,-37.8205,Docklands,water,5,Has facilities
+R5_C9,9,5,144.946,144.949,-37.822,-37.819,144.9475,-37.8205,Docklands,basic_need,1,Has facilities
+R5_C9,9,5,144.946,144.949,-37.822,-37.819,144.9475,-37.8205,Docklands,study_rest,0,No facilities
+R5_C10,10,5,144.949,144.952,-37.822,-37.819,144.9505,-37.8205,Docklands,water,0,No facilities
+R5_C10,10,5,144.949,144.952,-37.822,-37.819,144.9505,-37.8205,Docklands,basic_need,0,No facilities
+R5_C10,10,5,144.949,144.952,-37.822,-37.819,144.9505,-37.8205,Docklands,study_rest,0,No facilities
+R5_C11,11,5,144.952,144.955,-37.822,-37.819,144.9535,-37.8205,Flagstaff / West CBD,water,1,Has facilities
+R5_C11,11,5,144.952,144.955,-37.822,-37.819,144.9535,-37.8205,Flagstaff / West CBD,basic_need,0,No facilities
+R5_C11,11,5,144.952,144.955,-37.822,-37.819,144.9535,-37.8205,Flagstaff / West CBD,study_rest,0,No facilities
+R5_C12,12,5,144.955,144.958,-37.822,-37.819,144.9565,-37.8205,Flagstaff / West CBD,water,1,Has facilities
+R5_C12,12,5,144.955,144.958,-37.822,-37.819,144.9565,-37.8205,Flagstaff / West CBD,basic_need,1,Has facilities
+R5_C12,12,5,144.955,144.958,-37.822,-37.819,144.9565,-37.8205,Flagstaff / West CBD,study_rest,0,No facilities
+R5_C13,13,5,144.958,144.961,-37.822,-37.819,144.9595,-37.8205,CBD Core,water,3,Has facilities
+R5_C13,13,5,144.958,144.961,-37.822,-37.819,144.9595,-37.8205,CBD Core,basic_need,0,No facilities
+R5_C13,13,5,144.958,144.961,-37.822,-37.819,144.9595,-37.8205,CBD Core,study_rest,0,No facilities
+R5_C14,14,5,144.961,144.964,-37.822,-37.819,144.9625,-37.8205,CBD Core,water,1,Has facilities
+R5_C14,14,5,144.961,144.964,-37.822,-37.819,144.9625,-37.8205,CBD Core,basic_need,1,Has facilities
+R5_C14,14,5,144.961,144.964,-37.822,-37.819,144.9625,-37.8205,CBD Core,study_rest,0,No facilities
+R5_C15,15,5,144.964,144.967,-37.822,-37.819,144.9655,-37.8205,CBD Core,water,3,Has facilities
+R5_C15,15,5,144.964,144.967,-37.822,-37.819,144.9655,-37.8205,CBD Core,basic_need,1,Has facilities
+R5_C15,15,5,144.964,144.967,-37.822,-37.819,144.9655,-37.8205,CBD Core,study_rest,0,No facilities
+R5_C16,16,5,144.967,144.97,-37.822,-37.819,144.9685,-37.8205,CBD Core,water,1,Has facilities
+R5_C16,16,5,144.967,144.97,-37.822,-37.819,144.9685,-37.8205,CBD Core,basic_need,0,No facilities
+R5_C16,16,5,144.967,144.97,-37.822,-37.819,144.9685,-37.8205,CBD Core,study_rest,0,No facilities
+R5_C17,17,5,144.97,144.973,-37.822,-37.819,144.9715,-37.8205,CBD Core,water,6,Has facilities
+R5_C17,17,5,144.97,144.973,-37.822,-37.819,144.9715,-37.8205,CBD Core,basic_need,0,No facilities
+R5_C17,17,5,144.97,144.973,-37.822,-37.819,144.9715,-37.8205,CBD Core,study_rest,0,No facilities
+R5_C18,18,5,144.973,144.976,-37.822,-37.819,144.9745,-37.8205,CBD Core,water,1,Has facilities
+R5_C18,18,5,144.973,144.976,-37.822,-37.819,144.9745,-37.8205,CBD Core,basic_need,2,Has facilities
+R5_C18,18,5,144.973,144.976,-37.822,-37.819,144.9745,-37.8205,CBD Core,study_rest,0,No facilities
+R5_C19,19,5,144.976,144.979,-37.822,-37.819,144.9775,-37.8205,East Melbourne,water,0,No facilities
+R5_C19,19,5,144.976,144.979,-37.822,-37.819,144.9775,-37.8205,East Melbourne,basic_need,0,No facilities
+R5_C19,19,5,144.976,144.979,-37.822,-37.819,144.9775,-37.8205,East Melbourne,study_rest,0,No facilities
+R5_C20,20,5,144.979,144.982,-37.822,-37.819,144.9805,-37.8205,East Melbourne,water,0,No facilities
+R5_C20,20,5,144.979,144.982,-37.822,-37.819,144.9805,-37.8205,East Melbourne,basic_need,0,No facilities
+R5_C20,20,5,144.979,144.982,-37.822,-37.819,144.9805,-37.8205,East Melbourne,study_rest,0,No facilities
+R5_C21,21,5,144.982,144.985,-37.822,-37.819,144.9835,-37.8205,East Melbourne,water,0,No facilities
+R5_C21,21,5,144.982,144.985,-37.822,-37.819,144.9835,-37.8205,East Melbourne,basic_need,0,No facilities
+R5_C21,21,5,144.982,144.985,-37.822,-37.819,144.9835,-37.8205,East Melbourne,study_rest,0,No facilities
+R5_C22,22,5,144.985,144.988,-37.822,-37.819,144.9865,-37.8205,East Melbourne,water,0,No facilities
+R5_C22,22,5,144.985,144.988,-37.822,-37.819,144.9865,-37.8205,East Melbourne,basic_need,0,No facilities
+R5_C22,22,5,144.985,144.988,-37.822,-37.819,144.9865,-37.8205,East Melbourne,study_rest,0,No facilities
+R5_C23,23,5,144.988,144.991,-37.822,-37.819,144.9895,-37.8205,East Melbourne,water,0,No facilities
+R5_C23,23,5,144.988,144.991,-37.822,-37.819,144.9895,-37.8205,East Melbourne,basic_need,0,No facilities
+R5_C23,23,5,144.988,144.991,-37.822,-37.819,144.9895,-37.8205,East Melbourne,study_rest,0,No facilities
+R5_C24,24,5,144.991,144.994,-37.822,-37.819,144.9925,-37.8205,East Melbourne,water,0,No facilities
+R5_C24,24,5,144.991,144.994,-37.822,-37.819,144.9925,-37.8205,East Melbourne,basic_need,0,No facilities
+R5_C24,24,5,144.991,144.994,-37.822,-37.819,144.9925,-37.8205,East Melbourne,study_rest,0,No facilities
+R5_C25,25,5,144.994,144.996,-37.822,-37.819,144.995,-37.8205,East Melbourne,water,0,No facilities
+R5_C25,25,5,144.994,144.996,-37.822,-37.819,144.995,-37.8205,East Melbourne,basic_need,0,No facilities
+R5_C25,25,5,144.994,144.996,-37.822,-37.819,144.995,-37.8205,East Melbourne,study_rest,0,No facilities
+R6_C1,1,6,144.922,144.925,-37.819,-37.816,144.9235,-37.8175,Docklands,water,0,No facilities
+R6_C1,1,6,144.922,144.925,-37.819,-37.816,144.9235,-37.8175,Docklands,basic_need,0,No facilities
+R6_C1,1,6,144.922,144.925,-37.819,-37.816,144.9235,-37.8175,Docklands,study_rest,0,No facilities
+R6_C2,2,6,144.925,144.928,-37.819,-37.816,144.9265,-37.8175,Docklands,water,0,No facilities
+R6_C2,2,6,144.925,144.928,-37.819,-37.816,144.9265,-37.8175,Docklands,basic_need,0,No facilities
+R6_C2,2,6,144.925,144.928,-37.819,-37.816,144.9265,-37.8175,Docklands,study_rest,0,No facilities
+R6_C3,3,6,144.928,144.931,-37.819,-37.816,144.9295,-37.8175,Docklands,water,0,No facilities
+R6_C3,3,6,144.928,144.931,-37.819,-37.816,144.9295,-37.8175,Docklands,basic_need,0,No facilities
+R6_C3,3,6,144.928,144.931,-37.819,-37.816,144.9295,-37.8175,Docklands,study_rest,0,No facilities
+R6_C4,4,6,144.931,144.934,-37.819,-37.816,144.9325,-37.8175,Docklands,water,0,No facilities
+R6_C4,4,6,144.931,144.934,-37.819,-37.816,144.9325,-37.8175,Docklands,basic_need,0,No facilities
+R6_C4,4,6,144.931,144.934,-37.819,-37.816,144.9325,-37.8175,Docklands,study_rest,0,No facilities
+R6_C5,5,6,144.934,144.937,-37.819,-37.816,144.9355,-37.8175,Docklands,water,1,Has facilities
+R6_C5,5,6,144.934,144.937,-37.819,-37.816,144.9355,-37.8175,Docklands,basic_need,2,Has facilities
+R6_C5,5,6,144.934,144.937,-37.819,-37.816,144.9355,-37.8175,Docklands,study_rest,0,No facilities
+R6_C6,6,6,144.937,144.94,-37.819,-37.816,144.9385,-37.8175,Docklands,water,1,Has facilities
+R6_C6,6,6,144.937,144.94,-37.819,-37.816,144.9385,-37.8175,Docklands,basic_need,0,No facilities
+R6_C6,6,6,144.937,144.94,-37.819,-37.816,144.9385,-37.8175,Docklands,study_rest,0,No facilities
+R6_C7,7,6,144.94,144.943,-37.819,-37.816,144.9415,-37.8175,Docklands,water,1,Has facilities
+R6_C7,7,6,144.94,144.943,-37.819,-37.816,144.9415,-37.8175,Docklands,basic_need,0,No facilities
+R6_C7,7,6,144.94,144.943,-37.819,-37.816,144.9415,-37.8175,Docklands,study_rest,0,No facilities
+R6_C8,8,6,144.943,144.946,-37.819,-37.816,144.9445,-37.8175,Docklands,water,4,Has facilities
+R6_C8,8,6,144.943,144.946,-37.819,-37.816,144.9445,-37.8175,Docklands,basic_need,0,No facilities
+R6_C8,8,6,144.943,144.946,-37.819,-37.816,144.9445,-37.8175,Docklands,study_rest,0,No facilities
+R6_C9,9,6,144.946,144.949,-37.819,-37.816,144.9475,-37.8175,Docklands,water,3,Has facilities
+R6_C9,9,6,144.946,144.949,-37.819,-37.816,144.9475,-37.8175,Docklands,basic_need,0,No facilities
+R6_C9,9,6,144.946,144.949,-37.819,-37.816,144.9475,-37.8175,Docklands,study_rest,0,No facilities
+R6_C10,10,6,144.949,144.952,-37.819,-37.816,144.9505,-37.8175,Docklands,water,0,No facilities
+R6_C10,10,6,144.949,144.952,-37.819,-37.816,144.9505,-37.8175,Docklands,basic_need,0,No facilities
+R6_C10,10,6,144.949,144.952,-37.819,-37.816,144.9505,-37.8175,Docklands,study_rest,0,No facilities
+R6_C11,11,6,144.952,144.955,-37.819,-37.816,144.9535,-37.8175,Flagstaff / West CBD,water,0,No facilities
+R6_C11,11,6,144.952,144.955,-37.819,-37.816,144.9535,-37.8175,Flagstaff / West CBD,basic_need,0,No facilities
+R6_C11,11,6,144.952,144.955,-37.819,-37.816,144.9535,-37.8175,Flagstaff / West CBD,study_rest,0,No facilities
+R6_C12,12,6,144.955,144.958,-37.819,-37.816,144.9565,-37.8175,Flagstaff / West CBD,water,2,Has facilities
+R6_C12,12,6,144.955,144.958,-37.819,-37.816,144.9565,-37.8175,Flagstaff / West CBD,basic_need,0,No facilities
+R6_C12,12,6,144.955,144.958,-37.819,-37.816,144.9565,-37.8175,Flagstaff / West CBD,study_rest,0,No facilities
+R6_C13,13,6,144.958,144.961,-37.819,-37.816,144.9595,-37.8175,CBD Core,water,2,Has facilities
+R6_C13,13,6,144.958,144.961,-37.819,-37.816,144.9595,-37.8175,CBD Core,basic_need,1,Has facilities
+R6_C13,13,6,144.958,144.961,-37.819,-37.816,144.9595,-37.8175,CBD Core,study_rest,0,No facilities
+R6_C14,14,6,144.961,144.964,-37.819,-37.816,144.9625,-37.8175,CBD Core,water,0,No facilities
+R6_C14,14,6,144.961,144.964,-37.819,-37.816,144.9625,-37.8175,CBD Core,basic_need,0,No facilities
+R6_C14,14,6,144.961,144.964,-37.819,-37.816,144.9625,-37.8175,CBD Core,study_rest,0,No facilities
+R6_C15,15,6,144.964,144.967,-37.819,-37.816,144.9655,-37.8175,CBD Core,water,3,Has facilities
+R6_C15,15,6,144.964,144.967,-37.819,-37.816,144.9655,-37.8175,CBD Core,basic_need,1,Has facilities
+R6_C15,15,6,144.964,144.967,-37.819,-37.816,144.9655,-37.8175,CBD Core,study_rest,0,No facilities
+R6_C16,16,6,144.967,144.97,-37.819,-37.816,144.9685,-37.8175,CBD Core,water,1,Has facilities
+R6_C16,16,6,144.967,144.97,-37.819,-37.816,144.9685,-37.8175,CBD Core,basic_need,0,No facilities
+R6_C16,16,6,144.967,144.97,-37.819,-37.816,144.9685,-37.8175,CBD Core,study_rest,2,Has facilities
+R6_C17,17,6,144.97,144.973,-37.819,-37.816,144.9715,-37.8175,CBD Core,water,2,Has facilities
+R6_C17,17,6,144.97,144.973,-37.819,-37.816,144.9715,-37.8175,CBD Core,basic_need,1,Has facilities
+R6_C17,17,6,144.97,144.973,-37.819,-37.816,144.9715,-37.8175,CBD Core,study_rest,0,No facilities
+R6_C18,18,6,144.973,144.976,-37.819,-37.816,144.9745,-37.8175,CBD Core,water,3,Has facilities
+R6_C18,18,6,144.973,144.976,-37.819,-37.816,144.9745,-37.8175,CBD Core,basic_need,0,No facilities
+R6_C18,18,6,144.973,144.976,-37.819,-37.816,144.9745,-37.8175,CBD Core,study_rest,0,No facilities
+R6_C19,19,6,144.976,144.979,-37.819,-37.816,144.9775,-37.8175,East Melbourne,water,1,Has facilities
+R6_C19,19,6,144.976,144.979,-37.819,-37.816,144.9775,-37.8175,East Melbourne,basic_need,0,No facilities
+R6_C19,19,6,144.976,144.979,-37.819,-37.816,144.9775,-37.8175,East Melbourne,study_rest,0,No facilities
+R6_C20,20,6,144.979,144.982,-37.819,-37.816,144.9805,-37.8175,East Melbourne,water,0,No facilities
+R6_C20,20,6,144.979,144.982,-37.819,-37.816,144.9805,-37.8175,East Melbourne,basic_need,0,No facilities
+R6_C20,20,6,144.979,144.982,-37.819,-37.816,144.9805,-37.8175,East Melbourne,study_rest,0,No facilities
+R6_C21,21,6,144.982,144.985,-37.819,-37.816,144.9835,-37.8175,East Melbourne,water,1,Has facilities
+R6_C21,21,6,144.982,144.985,-37.819,-37.816,144.9835,-37.8175,East Melbourne,basic_need,0,No facilities
+R6_C21,21,6,144.982,144.985,-37.819,-37.816,144.9835,-37.8175,East Melbourne,study_rest,0,No facilities
+R6_C22,22,6,144.985,144.988,-37.819,-37.816,144.9865,-37.8175,East Melbourne,water,2,Has facilities
+R6_C22,22,6,144.985,144.988,-37.819,-37.816,144.9865,-37.8175,East Melbourne,basic_need,0,No facilities
+R6_C22,22,6,144.985,144.988,-37.819,-37.816,144.9865,-37.8175,East Melbourne,study_rest,0,No facilities
+R6_C23,23,6,144.988,144.991,-37.819,-37.816,144.9895,-37.8175,East Melbourne,water,0,No facilities
+R6_C23,23,6,144.988,144.991,-37.819,-37.816,144.9895,-37.8175,East Melbourne,basic_need,0,No facilities
+R6_C23,23,6,144.988,144.991,-37.819,-37.816,144.9895,-37.8175,East Melbourne,study_rest,0,No facilities
+R6_C24,24,6,144.991,144.994,-37.819,-37.816,144.9925,-37.8175,East Melbourne,water,0,No facilities
+R6_C24,24,6,144.991,144.994,-37.819,-37.816,144.9925,-37.8175,East Melbourne,basic_need,0,No facilities
+R6_C24,24,6,144.991,144.994,-37.819,-37.816,144.9925,-37.8175,East Melbourne,study_rest,0,No facilities
+R6_C25,25,6,144.994,144.996,-37.819,-37.816,144.995,-37.8175,East Melbourne,water,0,No facilities
+R6_C25,25,6,144.994,144.996,-37.819,-37.816,144.995,-37.8175,East Melbourne,basic_need,0,No facilities
+R6_C25,25,6,144.994,144.996,-37.819,-37.816,144.995,-37.8175,East Melbourne,study_rest,0,No facilities
+R7_C1,1,7,144.922,144.925,-37.816,-37.813,144.9235,-37.8145,Docklands,water,0,No facilities
+R7_C1,1,7,144.922,144.925,-37.816,-37.813,144.9235,-37.8145,Docklands,basic_need,0,No facilities
+R7_C1,1,7,144.922,144.925,-37.816,-37.813,144.9235,-37.8145,Docklands,study_rest,0,No facilities
+R7_C2,2,7,144.925,144.928,-37.816,-37.813,144.9265,-37.8145,Docklands,water,0,No facilities
+R7_C2,2,7,144.925,144.928,-37.816,-37.813,144.9265,-37.8145,Docklands,basic_need,0,No facilities
+R7_C2,2,7,144.925,144.928,-37.816,-37.813,144.9265,-37.8145,Docklands,study_rest,0,No facilities
+R7_C3,3,7,144.928,144.931,-37.816,-37.813,144.9295,-37.8145,Docklands,water,0,No facilities
+R7_C3,3,7,144.928,144.931,-37.816,-37.813,144.9295,-37.8145,Docklands,basic_need,0,No facilities
+R7_C3,3,7,144.928,144.931,-37.816,-37.813,144.9295,-37.8145,Docklands,study_rest,0,No facilities
+R7_C4,4,7,144.931,144.934,-37.816,-37.813,144.9325,-37.8145,Docklands,water,0,No facilities
+R7_C4,4,7,144.931,144.934,-37.816,-37.813,144.9325,-37.8145,Docklands,basic_need,0,No facilities
+R7_C4,4,7,144.931,144.934,-37.816,-37.813,144.9325,-37.8145,Docklands,study_rest,0,No facilities
+R7_C5,5,7,144.934,144.937,-37.816,-37.813,144.9355,-37.8145,Docklands,water,0,No facilities
+R7_C5,5,7,144.934,144.937,-37.816,-37.813,144.9355,-37.8145,Docklands,basic_need,0,No facilities
+R7_C5,5,7,144.934,144.937,-37.816,-37.813,144.9355,-37.8145,Docklands,study_rest,0,No facilities
+R7_C6,6,7,144.937,144.94,-37.816,-37.813,144.9385,-37.8145,Docklands,water,4,Has facilities
+R7_C6,6,7,144.937,144.94,-37.816,-37.813,144.9385,-37.8145,Docklands,basic_need,0,No facilities
+R7_C6,6,7,144.937,144.94,-37.816,-37.813,144.9385,-37.8145,Docklands,study_rest,0,No facilities
+R7_C7,7,7,144.94,144.943,-37.816,-37.813,144.9415,-37.8145,Docklands,water,3,Has facilities
+R7_C7,7,7,144.94,144.943,-37.816,-37.813,144.9415,-37.8145,Docklands,basic_need,1,Has facilities
+R7_C7,7,7,144.94,144.943,-37.816,-37.813,144.9415,-37.8145,Docklands,study_rest,0,No facilities
+R7_C8,8,7,144.943,144.946,-37.816,-37.813,144.9445,-37.8145,Docklands,water,3,Has facilities
+R7_C8,8,7,144.943,144.946,-37.816,-37.813,144.9445,-37.8145,Docklands,basic_need,0,No facilities
+R7_C8,8,7,144.943,144.946,-37.816,-37.813,144.9445,-37.8145,Docklands,study_rest,0,No facilities
+R7_C9,9,7,144.946,144.949,-37.816,-37.813,144.9475,-37.8145,Docklands,water,0,No facilities
+R7_C9,9,7,144.946,144.949,-37.816,-37.813,144.9475,-37.8145,Docklands,basic_need,0,No facilities
+R7_C9,9,7,144.946,144.949,-37.816,-37.813,144.9475,-37.8145,Docklands,study_rest,0,No facilities
+R7_C10,10,7,144.949,144.952,-37.816,-37.813,144.9505,-37.8145,Docklands,water,0,No facilities
+R7_C10,10,7,144.949,144.952,-37.816,-37.813,144.9505,-37.8145,Docklands,basic_need,0,No facilities
+R7_C10,10,7,144.949,144.952,-37.816,-37.813,144.9505,-37.8145,Docklands,study_rest,0,No facilities
+R7_C11,11,7,144.952,144.955,-37.816,-37.813,144.9535,-37.8145,Flagstaff / West CBD,water,1,Has facilities
+R7_C11,11,7,144.952,144.955,-37.816,-37.813,144.9535,-37.8145,Flagstaff / West CBD,basic_need,0,No facilities
+R7_C11,11,7,144.952,144.955,-37.816,-37.813,144.9535,-37.8145,Flagstaff / West CBD,study_rest,0,No facilities
+R7_C12,12,7,144.955,144.958,-37.816,-37.813,144.9565,-37.8145,Flagstaff / West CBD,water,0,No facilities
+R7_C12,12,7,144.955,144.958,-37.816,-37.813,144.9565,-37.8145,Flagstaff / West CBD,basic_need,1,Has facilities
+R7_C12,12,7,144.955,144.958,-37.816,-37.813,144.9565,-37.8145,Flagstaff / West CBD,study_rest,0,No facilities
+R7_C13,13,7,144.958,144.961,-37.816,-37.813,144.9595,-37.8145,CBD Core,water,2,Has facilities
+R7_C13,13,7,144.958,144.961,-37.816,-37.813,144.9595,-37.8145,CBD Core,basic_need,0,No facilities
+R7_C13,13,7,144.958,144.961,-37.816,-37.813,144.9595,-37.8145,CBD Core,study_rest,0,No facilities
+R7_C14,14,7,144.961,144.964,-37.816,-37.813,144.9625,-37.8145,CBD Core,water,2,Has facilities
+R7_C14,14,7,144.961,144.964,-37.816,-37.813,144.9625,-37.8145,CBD Core,basic_need,3,Has facilities
+R7_C14,14,7,144.961,144.964,-37.816,-37.813,144.9625,-37.8145,CBD Core,study_rest,0,No facilities
+R7_C15,15,7,144.964,144.967,-37.816,-37.813,144.9655,-37.8145,CBD Core,water,6,Has facilities
+R7_C15,15,7,144.964,144.967,-37.816,-37.813,144.9655,-37.8145,CBD Core,basic_need,2,Has facilities
+R7_C15,15,7,144.964,144.967,-37.816,-37.813,144.9655,-37.8145,CBD Core,study_rest,2,Has facilities
+R7_C16,16,7,144.967,144.97,-37.816,-37.813,144.9685,-37.8145,CBD Core,water,2,Has facilities
+R7_C16,16,7,144.967,144.97,-37.816,-37.813,144.9685,-37.8145,CBD Core,basic_need,0,No facilities
+R7_C16,16,7,144.967,144.97,-37.816,-37.813,144.9685,-37.8145,CBD Core,study_rest,1,Has facilities
+R7_C17,17,7,144.97,144.973,-37.816,-37.813,144.9715,-37.8145,CBD Core,water,0,No facilities
+R7_C17,17,7,144.97,144.973,-37.816,-37.813,144.9715,-37.8145,CBD Core,basic_need,2,Has facilities
+R7_C17,17,7,144.97,144.973,-37.816,-37.813,144.9715,-37.8145,CBD Core,study_rest,0,No facilities
+R7_C18,18,7,144.973,144.976,-37.816,-37.813,144.9745,-37.8145,CBD Core,water,2,Has facilities
+R7_C18,18,7,144.973,144.976,-37.816,-37.813,144.9745,-37.8145,CBD Core,basic_need,0,No facilities
+R7_C18,18,7,144.973,144.976,-37.816,-37.813,144.9745,-37.8145,CBD Core,study_rest,0,No facilities
+R7_C19,19,7,144.976,144.979,-37.816,-37.813,144.9775,-37.8145,East Melbourne,water,3,Has facilities
+R7_C19,19,7,144.976,144.979,-37.816,-37.813,144.9775,-37.8145,East Melbourne,basic_need,2,Has facilities
+R7_C19,19,7,144.976,144.979,-37.816,-37.813,144.9775,-37.8145,East Melbourne,study_rest,1,Has facilities
+R7_C20,20,7,144.979,144.982,-37.816,-37.813,144.9805,-37.8145,East Melbourne,water,3,Has facilities
+R7_C20,20,7,144.979,144.982,-37.816,-37.813,144.9805,-37.8145,East Melbourne,basic_need,0,No facilities
+R7_C20,20,7,144.979,144.982,-37.816,-37.813,144.9805,-37.8145,East Melbourne,study_rest,0,No facilities
+R7_C21,21,7,144.982,144.985,-37.816,-37.813,144.9835,-37.8145,East Melbourne,water,2,Has facilities
+R7_C21,21,7,144.982,144.985,-37.816,-37.813,144.9835,-37.8145,East Melbourne,basic_need,0,No facilities
+R7_C21,21,7,144.982,144.985,-37.816,-37.813,144.9835,-37.8145,East Melbourne,study_rest,0,No facilities
+R7_C22,22,7,144.985,144.988,-37.816,-37.813,144.9865,-37.8145,East Melbourne,water,0,No facilities
+R7_C22,22,7,144.985,144.988,-37.816,-37.813,144.9865,-37.8145,East Melbourne,basic_need,0,No facilities
+R7_C22,22,7,144.985,144.988,-37.816,-37.813,144.9865,-37.8145,East Melbourne,study_rest,0,No facilities
+R7_C23,23,7,144.988,144.991,-37.816,-37.813,144.9895,-37.8145,East Melbourne,water,1,Has facilities
+R7_C23,23,7,144.988,144.991,-37.816,-37.813,144.9895,-37.8145,East Melbourne,basic_need,0,No facilities
+R7_C23,23,7,144.988,144.991,-37.816,-37.813,144.9895,-37.8145,East Melbourne,study_rest,0,No facilities
+R7_C24,24,7,144.991,144.994,-37.816,-37.813,144.9925,-37.8145,East Melbourne,water,0,No facilities
+R7_C24,24,7,144.991,144.994,-37.816,-37.813,144.9925,-37.8145,East Melbourne,basic_need,0,No facilities
+R7_C24,24,7,144.991,144.994,-37.816,-37.813,144.9925,-37.8145,East Melbourne,study_rest,0,No facilities
+R7_C25,25,7,144.994,144.996,-37.816,-37.813,144.995,-37.8145,East Melbourne,water,0,No facilities
+R7_C25,25,7,144.994,144.996,-37.816,-37.813,144.995,-37.8145,East Melbourne,basic_need,0,No facilities
+R7_C25,25,7,144.994,144.996,-37.816,-37.813,144.995,-37.8145,East Melbourne,study_rest,0,No facilities
+R8_C1,1,8,144.922,144.925,-37.813,-37.81,144.9235,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C1,1,8,144.922,144.925,-37.813,-37.81,144.9235,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C1,1,8,144.922,144.925,-37.813,-37.81,144.9235,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C2,2,8,144.925,144.928,-37.813,-37.81,144.9265,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C2,2,8,144.925,144.928,-37.813,-37.81,144.9265,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C2,2,8,144.925,144.928,-37.813,-37.81,144.9265,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C3,3,8,144.928,144.931,-37.813,-37.81,144.9295,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C3,3,8,144.928,144.931,-37.813,-37.81,144.9295,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C3,3,8,144.928,144.931,-37.813,-37.81,144.9295,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C4,4,8,144.931,144.934,-37.813,-37.81,144.9325,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C4,4,8,144.931,144.934,-37.813,-37.81,144.9325,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C4,4,8,144.931,144.934,-37.813,-37.81,144.9325,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C5,5,8,144.934,144.937,-37.813,-37.81,144.9355,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C5,5,8,144.934,144.937,-37.813,-37.81,144.9355,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C5,5,8,144.934,144.937,-37.813,-37.81,144.9355,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C6,6,8,144.937,144.94,-37.813,-37.81,144.9385,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C6,6,8,144.937,144.94,-37.813,-37.81,144.9385,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C6,6,8,144.937,144.94,-37.813,-37.81,144.9385,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C7,7,8,144.94,144.943,-37.813,-37.81,144.9415,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C7,7,8,144.94,144.943,-37.813,-37.81,144.9415,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C7,7,8,144.94,144.943,-37.813,-37.81,144.9415,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C8,8,8,144.943,144.946,-37.813,-37.81,144.9445,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C8,8,8,144.943,144.946,-37.813,-37.81,144.9445,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C8,8,8,144.943,144.946,-37.813,-37.81,144.9445,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C9,9,8,144.946,144.949,-37.813,-37.81,144.9475,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C9,9,8,144.946,144.949,-37.813,-37.81,144.9475,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C9,9,8,144.946,144.949,-37.813,-37.81,144.9475,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C10,10,8,144.949,144.952,-37.813,-37.81,144.9505,-37.8115,Flagstaff / West CBD,water,0,No facilities
+R8_C10,10,8,144.949,144.952,-37.813,-37.81,144.9505,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C10,10,8,144.949,144.952,-37.813,-37.81,144.9505,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C11,11,8,144.952,144.955,-37.813,-37.81,144.9535,-37.8115,Flagstaff / West CBD,water,1,Has facilities
+R8_C11,11,8,144.952,144.955,-37.813,-37.81,144.9535,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C11,11,8,144.952,144.955,-37.813,-37.81,144.9535,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C12,12,8,144.955,144.958,-37.813,-37.81,144.9565,-37.8115,Flagstaff / West CBD,water,3,Has facilities
+R8_C12,12,8,144.955,144.958,-37.813,-37.81,144.9565,-37.8115,Flagstaff / West CBD,basic_need,0,No facilities
+R8_C12,12,8,144.955,144.958,-37.813,-37.81,144.9565,-37.8115,Flagstaff / West CBD,study_rest,0,No facilities
+R8_C13,13,8,144.958,144.961,-37.813,-37.81,144.9595,-37.8115,CBD Core,water,1,Has facilities
+R8_C13,13,8,144.958,144.961,-37.813,-37.81,144.9595,-37.8115,CBD Core,basic_need,1,Has facilities
+R8_C13,13,8,144.958,144.961,-37.813,-37.81,144.9595,-37.8115,CBD Core,study_rest,0,No facilities
+R8_C14,14,8,144.961,144.964,-37.813,-37.81,144.9625,-37.8115,CBD Core,water,3,Has facilities
+R8_C14,14,8,144.961,144.964,-37.813,-37.81,144.9625,-37.8115,CBD Core,basic_need,0,No facilities
+R8_C14,14,8,144.961,144.964,-37.813,-37.81,144.9625,-37.8115,CBD Core,study_rest,0,No facilities
+R8_C15,15,8,144.964,144.967,-37.813,-37.81,144.9655,-37.8115,CBD Core,water,7,Has facilities
+R8_C15,15,8,144.964,144.967,-37.813,-37.81,144.9655,-37.8115,CBD Core,basic_need,0,No facilities
+R8_C15,15,8,144.964,144.967,-37.813,-37.81,144.9655,-37.8115,CBD Core,study_rest,0,No facilities
+R8_C16,16,8,144.967,144.97,-37.813,-37.81,144.9685,-37.8115,CBD Core,water,2,Has facilities
+R8_C16,16,8,144.967,144.97,-37.813,-37.81,144.9685,-37.8115,CBD Core,basic_need,1,Has facilities
+R8_C16,16,8,144.967,144.97,-37.813,-37.81,144.9685,-37.8115,CBD Core,study_rest,0,No facilities
+R8_C17,17,8,144.97,144.973,-37.813,-37.81,144.9715,-37.8115,CBD Core,water,3,Has facilities
+R8_C17,17,8,144.97,144.973,-37.813,-37.81,144.9715,-37.8115,CBD Core,basic_need,0,No facilities
+R8_C17,17,8,144.97,144.973,-37.813,-37.81,144.9715,-37.8115,CBD Core,study_rest,0,No facilities
+R8_C18,18,8,144.973,144.976,-37.813,-37.81,144.9745,-37.8115,CBD Core,water,2,Has facilities
+R8_C18,18,8,144.973,144.976,-37.813,-37.81,144.9745,-37.8115,CBD Core,basic_need,1,Has facilities
+R8_C18,18,8,144.973,144.976,-37.813,-37.81,144.9745,-37.8115,CBD Core,study_rest,0,No facilities
+R8_C19,19,8,144.976,144.979,-37.813,-37.81,144.9775,-37.8115,East Melbourne,water,1,Has facilities
+R8_C19,19,8,144.976,144.979,-37.813,-37.81,144.9775,-37.8115,East Melbourne,basic_need,0,No facilities
+R8_C19,19,8,144.976,144.979,-37.813,-37.81,144.9775,-37.8115,East Melbourne,study_rest,0,No facilities
+R8_C20,20,8,144.979,144.982,-37.813,-37.81,144.9805,-37.8115,East Melbourne,water,3,Has facilities
+R8_C20,20,8,144.979,144.982,-37.813,-37.81,144.9805,-37.8115,East Melbourne,basic_need,0,No facilities
+R8_C20,20,8,144.979,144.982,-37.813,-37.81,144.9805,-37.8115,East Melbourne,study_rest,0,No facilities
+R8_C21,21,8,144.982,144.985,-37.813,-37.81,144.9835,-37.8115,East Melbourne,water,1,Has facilities
+R8_C21,21,8,144.982,144.985,-37.813,-37.81,144.9835,-37.8115,East Melbourne,basic_need,1,Has facilities
+R8_C21,21,8,144.982,144.985,-37.813,-37.81,144.9835,-37.8115,East Melbourne,study_rest,0,No facilities
+R8_C22,22,8,144.985,144.988,-37.813,-37.81,144.9865,-37.8115,East Melbourne,water,1,Has facilities
+R8_C22,22,8,144.985,144.988,-37.813,-37.81,144.9865,-37.8115,East Melbourne,basic_need,1,Has facilities
+R8_C22,22,8,144.985,144.988,-37.813,-37.81,144.9865,-37.8115,East Melbourne,study_rest,0,No facilities
+R8_C23,23,8,144.988,144.991,-37.813,-37.81,144.9895,-37.8115,East Melbourne,water,2,Has facilities
+R8_C23,23,8,144.988,144.991,-37.813,-37.81,144.9895,-37.8115,East Melbourne,basic_need,0,No facilities
+R8_C23,23,8,144.988,144.991,-37.813,-37.81,144.9895,-37.8115,East Melbourne,study_rest,0,No facilities
+R8_C24,24,8,144.991,144.994,-37.813,-37.81,144.9925,-37.8115,East Melbourne,water,1,Has facilities
+R8_C24,24,8,144.991,144.994,-37.813,-37.81,144.9925,-37.8115,East Melbourne,basic_need,0,No facilities
+R8_C24,24,8,144.991,144.994,-37.813,-37.81,144.9925,-37.8115,East Melbourne,study_rest,0,No facilities
+R8_C25,25,8,144.994,144.996,-37.813,-37.81,144.995,-37.8115,East Melbourne,water,0,No facilities
+R8_C25,25,8,144.994,144.996,-37.813,-37.81,144.995,-37.8115,East Melbourne,basic_need,0,No facilities
+R8_C25,25,8,144.994,144.996,-37.813,-37.81,144.995,-37.8115,East Melbourne,study_rest,0,No facilities
+R9_C1,1,9,144.922,144.925,-37.81,-37.807,144.9235,-37.8085,Flagstaff / West CBD,water,0,No facilities
+R9_C1,1,9,144.922,144.925,-37.81,-37.807,144.9235,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C1,1,9,144.922,144.925,-37.81,-37.807,144.9235,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C2,2,9,144.925,144.928,-37.81,-37.807,144.9265,-37.8085,Flagstaff / West CBD,water,0,No facilities
+R9_C2,2,9,144.925,144.928,-37.81,-37.807,144.9265,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C2,2,9,144.925,144.928,-37.81,-37.807,144.9265,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C3,3,9,144.928,144.931,-37.81,-37.807,144.9295,-37.8085,Flagstaff / West CBD,water,0,No facilities
+R9_C3,3,9,144.928,144.931,-37.81,-37.807,144.9295,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C3,3,9,144.928,144.931,-37.81,-37.807,144.9295,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C4,4,9,144.931,144.934,-37.81,-37.807,144.9325,-37.8085,Flagstaff / West CBD,water,0,No facilities
+R9_C4,4,9,144.931,144.934,-37.81,-37.807,144.9325,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C4,4,9,144.931,144.934,-37.81,-37.807,144.9325,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C5,5,9,144.934,144.937,-37.81,-37.807,144.9355,-37.8085,Flagstaff / West CBD,water,0,No facilities
+R9_C5,5,9,144.934,144.937,-37.81,-37.807,144.9355,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C5,5,9,144.934,144.937,-37.81,-37.807,144.9355,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C6,6,9,144.937,144.94,-37.81,-37.807,144.9385,-37.8085,Flagstaff / West CBD,water,0,No facilities
+R9_C6,6,9,144.937,144.94,-37.81,-37.807,144.9385,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C6,6,9,144.937,144.94,-37.81,-37.807,144.9385,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C7,7,9,144.94,144.943,-37.81,-37.807,144.9415,-37.8085,Flagstaff / West CBD,water,0,No facilities
+R9_C7,7,9,144.94,144.943,-37.81,-37.807,144.9415,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C7,7,9,144.94,144.943,-37.81,-37.807,144.9415,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C8,8,9,144.943,144.946,-37.81,-37.807,144.9445,-37.8085,Flagstaff / West CBD,water,1,Has facilities
+R9_C8,8,9,144.943,144.946,-37.81,-37.807,144.9445,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C8,8,9,144.943,144.946,-37.81,-37.807,144.9445,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C9,9,9,144.946,144.949,-37.81,-37.807,144.9475,-37.8085,Flagstaff / West CBD,water,1,Has facilities
+R9_C9,9,9,144.946,144.949,-37.81,-37.807,144.9475,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C9,9,9,144.946,144.949,-37.81,-37.807,144.9475,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C10,10,9,144.949,144.952,-37.81,-37.807,144.9505,-37.8085,Flagstaff / West CBD,water,1,Has facilities
+R9_C10,10,9,144.949,144.952,-37.81,-37.807,144.9505,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C10,10,9,144.949,144.952,-37.81,-37.807,144.9505,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C11,11,9,144.952,144.955,-37.81,-37.807,144.9535,-37.8085,Flagstaff / West CBD,water,1,Has facilities
+R9_C11,11,9,144.952,144.955,-37.81,-37.807,144.9535,-37.8085,Flagstaff / West CBD,basic_need,0,No facilities
+R9_C11,11,9,144.952,144.955,-37.81,-37.807,144.9535,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C12,12,9,144.955,144.958,-37.81,-37.807,144.9565,-37.8085,Flagstaff / West CBD,water,3,Has facilities
+R9_C12,12,9,144.955,144.958,-37.81,-37.807,144.9565,-37.8085,Flagstaff / West CBD,basic_need,2,Has facilities
+R9_C12,12,9,144.955,144.958,-37.81,-37.807,144.9565,-37.8085,Flagstaff / West CBD,study_rest,0,No facilities
+R9_C13,13,9,144.958,144.961,-37.81,-37.807,144.9595,-37.8085,CBD Core,water,0,No facilities
+R9_C13,13,9,144.958,144.961,-37.81,-37.807,144.9595,-37.8085,CBD Core,basic_need,1,Has facilities
+R9_C13,13,9,144.958,144.961,-37.81,-37.807,144.9595,-37.8085,CBD Core,study_rest,0,No facilities
+R9_C14,14,9,144.961,144.964,-37.81,-37.807,144.9625,-37.8085,CBD Core,water,3,Has facilities
+R9_C14,14,9,144.961,144.964,-37.81,-37.807,144.9625,-37.8085,CBD Core,basic_need,0,No facilities
+R9_C14,14,9,144.961,144.964,-37.81,-37.807,144.9625,-37.8085,CBD Core,study_rest,0,No facilities
+R9_C15,15,9,144.964,144.967,-37.81,-37.807,144.9655,-37.8085,CBD Core,water,1,Has facilities
+R9_C15,15,9,144.964,144.967,-37.81,-37.807,144.9655,-37.8085,CBD Core,basic_need,1,Has facilities
+R9_C15,15,9,144.964,144.967,-37.81,-37.807,144.9655,-37.8085,CBD Core,study_rest,2,Has facilities
+R9_C16,16,9,144.967,144.97,-37.81,-37.807,144.9685,-37.8085,CBD Core,water,1,Has facilities
+R9_C16,16,9,144.967,144.97,-37.81,-37.807,144.9685,-37.8085,CBD Core,basic_need,1,Has facilities
+R9_C16,16,9,144.967,144.97,-37.81,-37.807,144.9685,-37.8085,CBD Core,study_rest,0,No facilities
+R9_C17,17,9,144.97,144.973,-37.81,-37.807,144.9715,-37.8085,CBD Core,water,2,Has facilities
+R9_C17,17,9,144.97,144.973,-37.81,-37.807,144.9715,-37.8085,CBD Core,basic_need,0,No facilities
+R9_C17,17,9,144.97,144.973,-37.81,-37.807,144.9715,-37.8085,CBD Core,study_rest,0,No facilities
+R9_C18,18,9,144.973,144.976,-37.81,-37.807,144.9745,-37.8085,CBD Core,water,3,Has facilities
+R9_C18,18,9,144.973,144.976,-37.81,-37.807,144.9745,-37.8085,CBD Core,basic_need,1,Has facilities
+R9_C18,18,9,144.973,144.976,-37.81,-37.807,144.9745,-37.8085,CBD Core,study_rest,0,No facilities
+R9_C19,19,9,144.976,144.979,-37.81,-37.807,144.9775,-37.8085,East Melbourne,water,0,No facilities
+R9_C19,19,9,144.976,144.979,-37.81,-37.807,144.9775,-37.8085,East Melbourne,basic_need,0,No facilities
+R9_C19,19,9,144.976,144.979,-37.81,-37.807,144.9775,-37.8085,East Melbourne,study_rest,0,No facilities
+R9_C20,20,9,144.979,144.982,-37.81,-37.807,144.9805,-37.8085,East Melbourne,water,0,No facilities
+R9_C20,20,9,144.979,144.982,-37.81,-37.807,144.9805,-37.8085,East Melbourne,basic_need,0,No facilities
+R9_C20,20,9,144.979,144.982,-37.81,-37.807,144.9805,-37.8085,East Melbourne,study_rest,0,No facilities
+R9_C21,21,9,144.982,144.985,-37.81,-37.807,144.9835,-37.8085,East Melbourne,water,0,No facilities
+R9_C21,21,9,144.982,144.985,-37.81,-37.807,144.9835,-37.8085,East Melbourne,basic_need,0,No facilities
+R9_C21,21,9,144.982,144.985,-37.81,-37.807,144.9835,-37.8085,East Melbourne,study_rest,0,No facilities
+R9_C22,22,9,144.985,144.988,-37.81,-37.807,144.9865,-37.8085,East Melbourne,water,0,No facilities
+R9_C22,22,9,144.985,144.988,-37.81,-37.807,144.9865,-37.8085,East Melbourne,basic_need,0,No facilities
+R9_C22,22,9,144.985,144.988,-37.81,-37.807,144.9865,-37.8085,East Melbourne,study_rest,0,No facilities
+R9_C23,23,9,144.988,144.991,-37.81,-37.807,144.9895,-37.8085,East Melbourne,water,0,No facilities
+R9_C23,23,9,144.988,144.991,-37.81,-37.807,144.9895,-37.8085,East Melbourne,basic_need,0,No facilities
+R9_C23,23,9,144.988,144.991,-37.81,-37.807,144.9895,-37.8085,East Melbourne,study_rest,0,No facilities
+R9_C24,24,9,144.991,144.994,-37.81,-37.807,144.9925,-37.8085,East Melbourne,water,0,No facilities
+R9_C24,24,9,144.991,144.994,-37.81,-37.807,144.9925,-37.8085,East Melbourne,basic_need,0,No facilities
+R9_C24,24,9,144.991,144.994,-37.81,-37.807,144.9925,-37.8085,East Melbourne,study_rest,0,No facilities
+R9_C25,25,9,144.994,144.996,-37.81,-37.807,144.995,-37.8085,East Melbourne,water,0,No facilities
+R9_C25,25,9,144.994,144.996,-37.81,-37.807,144.995,-37.8085,East Melbourne,basic_need,0,No facilities
+R9_C25,25,9,144.994,144.996,-37.81,-37.807,144.995,-37.8085,East Melbourne,study_rest,0,No facilities
+R10_C1,1,10,144.922,144.925,-37.807,-37.804,144.9235,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C1,1,10,144.922,144.925,-37.807,-37.804,144.9235,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C1,1,10,144.922,144.925,-37.807,-37.804,144.9235,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C2,2,10,144.925,144.928,-37.807,-37.804,144.9265,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C2,2,10,144.925,144.928,-37.807,-37.804,144.9265,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C2,2,10,144.925,144.928,-37.807,-37.804,144.9265,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C3,3,10,144.928,144.931,-37.807,-37.804,144.9295,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C3,3,10,144.928,144.931,-37.807,-37.804,144.9295,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C3,3,10,144.928,144.931,-37.807,-37.804,144.9295,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C4,4,10,144.931,144.934,-37.807,-37.804,144.9325,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C4,4,10,144.931,144.934,-37.807,-37.804,144.9325,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C4,4,10,144.931,144.934,-37.807,-37.804,144.9325,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C5,5,10,144.934,144.937,-37.807,-37.804,144.9355,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C5,5,10,144.934,144.937,-37.807,-37.804,144.9355,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C5,5,10,144.934,144.937,-37.807,-37.804,144.9355,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C6,6,10,144.937,144.94,-37.807,-37.804,144.9385,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C6,6,10,144.937,144.94,-37.807,-37.804,144.9385,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C6,6,10,144.937,144.94,-37.807,-37.804,144.9385,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C7,7,10,144.94,144.943,-37.807,-37.804,144.9415,-37.8055,Flagstaff / West CBD,water,1,Has facilities
+R10_C7,7,10,144.94,144.943,-37.807,-37.804,144.9415,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C7,7,10,144.94,144.943,-37.807,-37.804,144.9415,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C8,8,10,144.943,144.946,-37.807,-37.804,144.9445,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C8,8,10,144.943,144.946,-37.807,-37.804,144.9445,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C8,8,10,144.943,144.946,-37.807,-37.804,144.9445,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C9,9,10,144.946,144.949,-37.807,-37.804,144.9475,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C9,9,10,144.946,144.949,-37.807,-37.804,144.9475,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C9,9,10,144.946,144.949,-37.807,-37.804,144.9475,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C10,10,10,144.949,144.952,-37.807,-37.804,144.9505,-37.8055,Flagstaff / West CBD,water,1,Has facilities
+R10_C10,10,10,144.949,144.952,-37.807,-37.804,144.9505,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C10,10,10,144.949,144.952,-37.807,-37.804,144.9505,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C11,11,10,144.952,144.955,-37.807,-37.804,144.9535,-37.8055,Flagstaff / West CBD,water,0,No facilities
+R10_C11,11,10,144.952,144.955,-37.807,-37.804,144.9535,-37.8055,Flagstaff / West CBD,basic_need,0,No facilities
+R10_C11,11,10,144.952,144.955,-37.807,-37.804,144.9535,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C12,12,10,144.955,144.958,-37.807,-37.804,144.9565,-37.8055,Flagstaff / West CBD,water,2,Has facilities
+R10_C12,12,10,144.955,144.958,-37.807,-37.804,144.9565,-37.8055,Flagstaff / West CBD,basic_need,1,Has facilities
+R10_C12,12,10,144.955,144.958,-37.807,-37.804,144.9565,-37.8055,Flagstaff / West CBD,study_rest,0,No facilities
+R10_C13,13,10,144.958,144.961,-37.807,-37.804,144.9595,-37.8055,CBD Core,water,3,Has facilities
+R10_C13,13,10,144.958,144.961,-37.807,-37.804,144.9595,-37.8055,CBD Core,basic_need,2,Has facilities
+R10_C13,13,10,144.958,144.961,-37.807,-37.804,144.9595,-37.8055,CBD Core,study_rest,0,No facilities
+R10_C14,14,10,144.961,144.964,-37.807,-37.804,144.9625,-37.8055,CBD Core,water,1,Has facilities
+R10_C14,14,10,144.961,144.964,-37.807,-37.804,144.9625,-37.8055,CBD Core,basic_need,2,Has facilities
+R10_C14,14,10,144.961,144.964,-37.807,-37.804,144.9625,-37.8055,CBD Core,study_rest,0,No facilities
+R10_C15,15,10,144.964,144.967,-37.807,-37.804,144.9655,-37.8055,CBD Core,water,0,No facilities
+R10_C15,15,10,144.964,144.967,-37.807,-37.804,144.9655,-37.8055,CBD Core,basic_need,0,No facilities
+R10_C15,15,10,144.964,144.967,-37.807,-37.804,144.9655,-37.8055,CBD Core,study_rest,0,No facilities
+R10_C16,16,10,144.967,144.97,-37.807,-37.804,144.9685,-37.8055,CBD Core,water,1,Has facilities
+R10_C16,16,10,144.967,144.97,-37.807,-37.804,144.9685,-37.8055,CBD Core,basic_need,1,Has facilities
+R10_C16,16,10,144.967,144.97,-37.807,-37.804,144.9685,-37.8055,CBD Core,study_rest,0,No facilities
+R10_C17,17,10,144.97,144.973,-37.807,-37.804,144.9715,-37.8055,CBD Core,water,2,Has facilities
+R10_C17,17,10,144.97,144.973,-37.807,-37.804,144.9715,-37.8055,CBD Core,basic_need,0,No facilities
+R10_C17,17,10,144.97,144.973,-37.807,-37.804,144.9715,-37.8055,CBD Core,study_rest,0,No facilities
+R10_C18,18,10,144.973,144.976,-37.807,-37.804,144.9745,-37.8055,CBD Core,water,0,No facilities
+R10_C18,18,10,144.973,144.976,-37.807,-37.804,144.9745,-37.8055,CBD Core,basic_need,0,No facilities
+R10_C18,18,10,144.973,144.976,-37.807,-37.804,144.9745,-37.8055,CBD Core,study_rest,0,No facilities
+R10_C19,19,10,144.976,144.979,-37.807,-37.804,144.9775,-37.8055,East Melbourne,water,0,No facilities
+R10_C19,19,10,144.976,144.979,-37.807,-37.804,144.9775,-37.8055,East Melbourne,basic_need,0,No facilities
+R10_C19,19,10,144.976,144.979,-37.807,-37.804,144.9775,-37.8055,East Melbourne,study_rest,0,No facilities
+R10_C20,20,10,144.979,144.982,-37.807,-37.804,144.9805,-37.8055,East Melbourne,water,0,No facilities
+R10_C20,20,10,144.979,144.982,-37.807,-37.804,144.9805,-37.8055,East Melbourne,basic_need,0,No facilities
+R10_C20,20,10,144.979,144.982,-37.807,-37.804,144.9805,-37.8055,East Melbourne,study_rest,0,No facilities
+R10_C21,21,10,144.982,144.985,-37.807,-37.804,144.9835,-37.8055,East Melbourne,water,0,No facilities
+R10_C21,21,10,144.982,144.985,-37.807,-37.804,144.9835,-37.8055,East Melbourne,basic_need,0,No facilities
+R10_C21,21,10,144.982,144.985,-37.807,-37.804,144.9835,-37.8055,East Melbourne,study_rest,0,No facilities
+R10_C22,22,10,144.985,144.988,-37.807,-37.804,144.9865,-37.8055,East Melbourne,water,0,No facilities
+R10_C22,22,10,144.985,144.988,-37.807,-37.804,144.9865,-37.8055,East Melbourne,basic_need,0,No facilities
+R10_C22,22,10,144.985,144.988,-37.807,-37.804,144.9865,-37.8055,East Melbourne,study_rest,0,No facilities
+R10_C23,23,10,144.988,144.991,-37.807,-37.804,144.9895,-37.8055,East Melbourne,water,0,No facilities
+R10_C23,23,10,144.988,144.991,-37.807,-37.804,144.9895,-37.8055,East Melbourne,basic_need,0,No facilities
+R10_C23,23,10,144.988,144.991,-37.807,-37.804,144.9895,-37.8055,East Melbourne,study_rest,0,No facilities
+R10_C24,24,10,144.991,144.994,-37.807,-37.804,144.9925,-37.8055,East Melbourne,water,0,No facilities
+R10_C24,24,10,144.991,144.994,-37.807,-37.804,144.9925,-37.8055,East Melbourne,basic_need,0,No facilities
+R10_C24,24,10,144.991,144.994,-37.807,-37.804,144.9925,-37.8055,East Melbourne,study_rest,0,No facilities
+R10_C25,25,10,144.994,144.996,-37.807,-37.804,144.995,-37.8055,East Melbourne,water,0,No facilities
+R10_C25,25,10,144.994,144.996,-37.807,-37.804,144.995,-37.8055,East Melbourne,basic_need,0,No facilities
+R10_C25,25,10,144.994,144.996,-37.807,-37.804,144.995,-37.8055,East Melbourne,study_rest,0,No facilities
+R11_C1,1,11,144.922,144.925,-37.804,-37.801,144.9235,-37.8025,Carlton,water,0,No facilities
+R11_C1,1,11,144.922,144.925,-37.804,-37.801,144.9235,-37.8025,Carlton,basic_need,0,No facilities
+R11_C1,1,11,144.922,144.925,-37.804,-37.801,144.9235,-37.8025,Carlton,study_rest,0,No facilities
+R11_C2,2,11,144.925,144.928,-37.804,-37.801,144.9265,-37.8025,Carlton,water,0,No facilities
+R11_C2,2,11,144.925,144.928,-37.804,-37.801,144.9265,-37.8025,Carlton,basic_need,0,No facilities
+R11_C2,2,11,144.925,144.928,-37.804,-37.801,144.9265,-37.8025,Carlton,study_rest,0,No facilities
+R11_C3,3,11,144.928,144.931,-37.804,-37.801,144.9295,-37.8025,Carlton,water,0,No facilities
+R11_C3,3,11,144.928,144.931,-37.804,-37.801,144.9295,-37.8025,Carlton,basic_need,0,No facilities
+R11_C3,3,11,144.928,144.931,-37.804,-37.801,144.9295,-37.8025,Carlton,study_rest,0,No facilities
+R11_C4,4,11,144.931,144.934,-37.804,-37.801,144.9325,-37.8025,Carlton,water,0,No facilities
+R11_C4,4,11,144.931,144.934,-37.804,-37.801,144.9325,-37.8025,Carlton,basic_need,0,No facilities
+R11_C4,4,11,144.931,144.934,-37.804,-37.801,144.9325,-37.8025,Carlton,study_rest,0,No facilities
+R11_C5,5,11,144.934,144.937,-37.804,-37.801,144.9355,-37.8025,Carlton,water,0,No facilities
+R11_C5,5,11,144.934,144.937,-37.804,-37.801,144.9355,-37.8025,Carlton,basic_need,0,No facilities
+R11_C5,5,11,144.934,144.937,-37.804,-37.801,144.9355,-37.8025,Carlton,study_rest,0,No facilities
+R11_C6,6,11,144.937,144.94,-37.804,-37.801,144.9385,-37.8025,Carlton,water,0,No facilities
+R11_C6,6,11,144.937,144.94,-37.804,-37.801,144.9385,-37.8025,Carlton,basic_need,0,No facilities
+R11_C6,6,11,144.937,144.94,-37.804,-37.801,144.9385,-37.8025,Carlton,study_rest,0,No facilities
+R11_C7,7,11,144.94,144.943,-37.804,-37.801,144.9415,-37.8025,Carlton,water,0,No facilities
+R11_C7,7,11,144.94,144.943,-37.804,-37.801,144.9415,-37.8025,Carlton,basic_need,0,No facilities
+R11_C7,7,11,144.94,144.943,-37.804,-37.801,144.9415,-37.8025,Carlton,study_rest,0,No facilities
+R11_C8,8,11,144.943,144.946,-37.804,-37.801,144.9445,-37.8025,Carlton,water,0,No facilities
+R11_C8,8,11,144.943,144.946,-37.804,-37.801,144.9445,-37.8025,Carlton,basic_need,0,No facilities
+R11_C8,8,11,144.943,144.946,-37.804,-37.801,144.9445,-37.8025,Carlton,study_rest,0,No facilities
+R11_C9,9,11,144.946,144.949,-37.804,-37.801,144.9475,-37.8025,Carlton,water,0,No facilities
+R11_C9,9,11,144.946,144.949,-37.804,-37.801,144.9475,-37.8025,Carlton,basic_need,0,No facilities
+R11_C9,9,11,144.946,144.949,-37.804,-37.801,144.9475,-37.8025,Carlton,study_rest,0,No facilities
+R11_C10,10,11,144.949,144.952,-37.804,-37.801,144.9505,-37.8025,Carlton,water,1,Has facilities
+R11_C10,10,11,144.949,144.952,-37.804,-37.801,144.9505,-37.8025,Carlton,basic_need,2,Has facilities
+R11_C10,10,11,144.949,144.952,-37.804,-37.801,144.9505,-37.8025,Carlton,study_rest,0,No facilities
+R11_C11,11,11,144.952,144.955,-37.804,-37.801,144.9535,-37.8025,Carlton,water,0,No facilities
+R11_C11,11,11,144.952,144.955,-37.804,-37.801,144.9535,-37.8025,Carlton,basic_need,0,No facilities
+R11_C11,11,11,144.952,144.955,-37.804,-37.801,144.9535,-37.8025,Carlton,study_rest,0,No facilities
+R11_C12,12,11,144.955,144.958,-37.804,-37.801,144.9565,-37.8025,Carlton,water,1,Has facilities
+R11_C12,12,11,144.955,144.958,-37.804,-37.801,144.9565,-37.8025,Carlton,basic_need,0,No facilities
+R11_C12,12,11,144.955,144.958,-37.804,-37.801,144.9565,-37.8025,Carlton,study_rest,0,No facilities
+R11_C13,13,11,144.958,144.961,-37.804,-37.801,144.9595,-37.8025,Carlton,water,1,Has facilities
+R11_C13,13,11,144.958,144.961,-37.804,-37.801,144.9595,-37.8025,Carlton,basic_need,1,Has facilities
+R11_C13,13,11,144.958,144.961,-37.804,-37.801,144.9595,-37.8025,Carlton,study_rest,0,No facilities
+R11_C14,14,11,144.961,144.964,-37.804,-37.801,144.9625,-37.8025,Carlton,water,1,Has facilities
+R11_C14,14,11,144.961,144.964,-37.804,-37.801,144.9625,-37.8025,Carlton,basic_need,1,Has facilities
+R11_C14,14,11,144.961,144.964,-37.804,-37.801,144.9625,-37.8025,Carlton,study_rest,0,No facilities
+R11_C15,15,11,144.964,144.967,-37.804,-37.801,144.9655,-37.8025,Carlton,water,4,Has facilities
+R11_C15,15,11,144.964,144.967,-37.804,-37.801,144.9655,-37.8025,Carlton,basic_need,1,Has facilities
+R11_C15,15,11,144.964,144.967,-37.804,-37.801,144.9655,-37.8025,Carlton,study_rest,0,No facilities
+R11_C16,16,11,144.967,144.97,-37.804,-37.801,144.9685,-37.8025,Carlton,water,0,No facilities
+R11_C16,16,11,144.967,144.97,-37.804,-37.801,144.9685,-37.8025,Carlton,basic_need,1,Has facilities
+R11_C16,16,11,144.967,144.97,-37.804,-37.801,144.9685,-37.8025,Carlton,study_rest,0,No facilities
+R11_C17,17,11,144.97,144.973,-37.804,-37.801,144.9715,-37.8025,Carlton,water,4,Has facilities
+R11_C17,17,11,144.97,144.973,-37.804,-37.801,144.9715,-37.8025,Carlton,basic_need,0,No facilities
+R11_C17,17,11,144.97,144.973,-37.804,-37.801,144.9715,-37.8025,Carlton,study_rest,0,No facilities
+R11_C18,18,11,144.973,144.976,-37.804,-37.801,144.9745,-37.8025,Carlton,water,0,No facilities
+R11_C18,18,11,144.973,144.976,-37.804,-37.801,144.9745,-37.8025,Carlton,basic_need,0,No facilities
+R11_C18,18,11,144.973,144.976,-37.804,-37.801,144.9745,-37.8025,Carlton,study_rest,0,No facilities
+R11_C19,19,11,144.976,144.979,-37.804,-37.801,144.9775,-37.8025,East Melbourne,water,0,No facilities
+R11_C19,19,11,144.976,144.979,-37.804,-37.801,144.9775,-37.8025,East Melbourne,basic_need,0,No facilities
+R11_C19,19,11,144.976,144.979,-37.804,-37.801,144.9775,-37.8025,East Melbourne,study_rest,0,No facilities
+R11_C20,20,11,144.979,144.982,-37.804,-37.801,144.9805,-37.8025,East Melbourne,water,0,No facilities
+R11_C20,20,11,144.979,144.982,-37.804,-37.801,144.9805,-37.8025,East Melbourne,basic_need,0,No facilities
+R11_C20,20,11,144.979,144.982,-37.804,-37.801,144.9805,-37.8025,East Melbourne,study_rest,0,No facilities
+R11_C21,21,11,144.982,144.985,-37.804,-37.801,144.9835,-37.8025,East Melbourne,water,0,No facilities
+R11_C21,21,11,144.982,144.985,-37.804,-37.801,144.9835,-37.8025,East Melbourne,basic_need,0,No facilities
+R11_C21,21,11,144.982,144.985,-37.804,-37.801,144.9835,-37.8025,East Melbourne,study_rest,0,No facilities
+R11_C22,22,11,144.985,144.988,-37.804,-37.801,144.9865,-37.8025,East Melbourne,water,0,No facilities
+R11_C22,22,11,144.985,144.988,-37.804,-37.801,144.9865,-37.8025,East Melbourne,basic_need,0,No facilities
+R11_C22,22,11,144.985,144.988,-37.804,-37.801,144.9865,-37.8025,East Melbourne,study_rest,0,No facilities
+R11_C23,23,11,144.988,144.991,-37.804,-37.801,144.9895,-37.8025,East Melbourne,water,0,No facilities
+R11_C23,23,11,144.988,144.991,-37.804,-37.801,144.9895,-37.8025,East Melbourne,basic_need,0,No facilities
+R11_C23,23,11,144.988,144.991,-37.804,-37.801,144.9895,-37.8025,East Melbourne,study_rest,0,No facilities
+R11_C24,24,11,144.991,144.994,-37.804,-37.801,144.9925,-37.8025,East Melbourne,water,0,No facilities
+R11_C24,24,11,144.991,144.994,-37.804,-37.801,144.9925,-37.8025,East Melbourne,basic_need,0,No facilities
+R11_C24,24,11,144.991,144.994,-37.804,-37.801,144.9925,-37.8025,East Melbourne,study_rest,0,No facilities
+R11_C25,25,11,144.994,144.996,-37.804,-37.801,144.995,-37.8025,East Melbourne,water,0,No facilities
+R11_C25,25,11,144.994,144.996,-37.804,-37.801,144.995,-37.8025,East Melbourne,basic_need,0,No facilities
+R11_C25,25,11,144.994,144.996,-37.804,-37.801,144.995,-37.8025,East Melbourne,study_rest,0,No facilities
+R12_C1,1,12,144.922,144.925,-37.801,-37.798,144.9235,-37.7995,Carlton,water,1,Has facilities
+R12_C1,1,12,144.922,144.925,-37.801,-37.798,144.9235,-37.7995,Carlton,basic_need,0,No facilities
+R12_C1,1,12,144.922,144.925,-37.801,-37.798,144.9235,-37.7995,Carlton,study_rest,0,No facilities
+R12_C2,2,12,144.925,144.928,-37.801,-37.798,144.9265,-37.7995,Carlton,water,1,Has facilities
+R12_C2,2,12,144.925,144.928,-37.801,-37.798,144.9265,-37.7995,Carlton,basic_need,1,Has facilities
+R12_C2,2,12,144.925,144.928,-37.801,-37.798,144.9265,-37.7995,Carlton,study_rest,0,No facilities
+R12_C3,3,12,144.928,144.931,-37.801,-37.798,144.9295,-37.7995,Carlton,water,0,No facilities
+R12_C3,3,12,144.928,144.931,-37.801,-37.798,144.9295,-37.7995,Carlton,basic_need,0,No facilities
+R12_C3,3,12,144.928,144.931,-37.801,-37.798,144.9295,-37.7995,Carlton,study_rest,0,No facilities
+R12_C4,4,12,144.931,144.934,-37.801,-37.798,144.9325,-37.7995,Carlton,water,0,No facilities
+R12_C4,4,12,144.931,144.934,-37.801,-37.798,144.9325,-37.7995,Carlton,basic_need,0,No facilities
+R12_C4,4,12,144.931,144.934,-37.801,-37.798,144.9325,-37.7995,Carlton,study_rest,0,No facilities
+R12_C5,5,12,144.934,144.937,-37.801,-37.798,144.9355,-37.7995,Carlton,water,0,No facilities
+R12_C5,5,12,144.934,144.937,-37.801,-37.798,144.9355,-37.7995,Carlton,basic_need,0,No facilities
+R12_C5,5,12,144.934,144.937,-37.801,-37.798,144.9355,-37.7995,Carlton,study_rest,0,No facilities
+R12_C6,6,12,144.937,144.94,-37.801,-37.798,144.9385,-37.7995,Carlton,water,0,No facilities
+R12_C6,6,12,144.937,144.94,-37.801,-37.798,144.9385,-37.7995,Carlton,basic_need,0,No facilities
+R12_C6,6,12,144.937,144.94,-37.801,-37.798,144.9385,-37.7995,Carlton,study_rest,0,No facilities
+R12_C7,7,12,144.94,144.943,-37.801,-37.798,144.9415,-37.7995,Carlton,water,1,Has facilities
+R12_C7,7,12,144.94,144.943,-37.801,-37.798,144.9415,-37.7995,Carlton,basic_need,0,No facilities
+R12_C7,7,12,144.94,144.943,-37.801,-37.798,144.9415,-37.7995,Carlton,study_rest,0,No facilities
+R12_C8,8,12,144.943,144.946,-37.801,-37.798,144.9445,-37.7995,Carlton,water,2,Has facilities
+R12_C8,8,12,144.943,144.946,-37.801,-37.798,144.9445,-37.7995,Carlton,basic_need,0,No facilities
+R12_C8,8,12,144.943,144.946,-37.801,-37.798,144.9445,-37.7995,Carlton,study_rest,0,No facilities
+R12_C9,9,12,144.946,144.949,-37.801,-37.798,144.9475,-37.7995,Carlton,water,0,No facilities
+R12_C9,9,12,144.946,144.949,-37.801,-37.798,144.9475,-37.7995,Carlton,basic_need,0,No facilities
+R12_C9,9,12,144.946,144.949,-37.801,-37.798,144.9475,-37.7995,Carlton,study_rest,0,No facilities
+R12_C10,10,12,144.949,144.952,-37.801,-37.798,144.9505,-37.7995,Carlton,water,1,Has facilities
+R12_C10,10,12,144.949,144.952,-37.801,-37.798,144.9505,-37.7995,Carlton,basic_need,0,No facilities
+R12_C10,10,12,144.949,144.952,-37.801,-37.798,144.9505,-37.7995,Carlton,study_rest,0,No facilities
+R12_C11,11,12,144.952,144.955,-37.801,-37.798,144.9535,-37.7995,Carlton,water,0,No facilities
+R12_C11,11,12,144.952,144.955,-37.801,-37.798,144.9535,-37.7995,Carlton,basic_need,0,No facilities
+R12_C11,11,12,144.952,144.955,-37.801,-37.798,144.9535,-37.7995,Carlton,study_rest,0,No facilities
+R12_C12,12,12,144.955,144.958,-37.801,-37.798,144.9565,-37.7995,Carlton,water,0,No facilities
+R12_C12,12,12,144.955,144.958,-37.801,-37.798,144.9565,-37.7995,Carlton,basic_need,0,No facilities
+R12_C12,12,12,144.955,144.958,-37.801,-37.798,144.9565,-37.7995,Carlton,study_rest,0,No facilities
+R12_C13,13,12,144.958,144.961,-37.801,-37.798,144.9595,-37.7995,Carlton,water,1,Has facilities
+R12_C13,13,12,144.958,144.961,-37.801,-37.798,144.9595,-37.7995,Carlton,basic_need,0,No facilities
+R12_C13,13,12,144.958,144.961,-37.801,-37.798,144.9595,-37.7995,Carlton,study_rest,2,Has facilities
+R12_C14,14,12,144.961,144.964,-37.801,-37.798,144.9625,-37.7995,Carlton,water,1,Has facilities
+R12_C14,14,12,144.961,144.964,-37.801,-37.798,144.9625,-37.7995,Carlton,basic_need,0,No facilities
+R12_C14,14,12,144.961,144.964,-37.801,-37.798,144.9625,-37.7995,Carlton,study_rest,0,No facilities
+R12_C15,15,12,144.964,144.967,-37.801,-37.798,144.9655,-37.7995,Carlton,water,2,Has facilities
+R12_C15,15,12,144.964,144.967,-37.801,-37.798,144.9655,-37.7995,Carlton,basic_need,0,No facilities
+R12_C15,15,12,144.964,144.967,-37.801,-37.798,144.9655,-37.7995,Carlton,study_rest,0,No facilities
+R12_C16,16,12,144.967,144.97,-37.801,-37.798,144.9685,-37.7995,Carlton,water,0,No facilities
+R12_C16,16,12,144.967,144.97,-37.801,-37.798,144.9685,-37.7995,Carlton,basic_need,1,Has facilities
+R12_C16,16,12,144.967,144.97,-37.801,-37.798,144.9685,-37.7995,Carlton,study_rest,0,No facilities
+R12_C17,17,12,144.97,144.973,-37.801,-37.798,144.9715,-37.7995,Carlton,water,2,Has facilities
+R12_C17,17,12,144.97,144.973,-37.801,-37.798,144.9715,-37.7995,Carlton,basic_need,0,No facilities
+R12_C17,17,12,144.97,144.973,-37.801,-37.798,144.9715,-37.7995,Carlton,study_rest,0,No facilities
+R12_C18,18,12,144.973,144.976,-37.801,-37.798,144.9745,-37.7995,Carlton,water,0,No facilities
+R12_C18,18,12,144.973,144.976,-37.801,-37.798,144.9745,-37.7995,Carlton,basic_need,0,No facilities
+R12_C18,18,12,144.973,144.976,-37.801,-37.798,144.9745,-37.7995,Carlton,study_rest,0,No facilities
+R12_C19,19,12,144.976,144.979,-37.801,-37.798,144.9775,-37.7995,East Melbourne,water,0,No facilities
+R12_C19,19,12,144.976,144.979,-37.801,-37.798,144.9775,-37.7995,East Melbourne,basic_need,0,No facilities
+R12_C19,19,12,144.976,144.979,-37.801,-37.798,144.9775,-37.7995,East Melbourne,study_rest,0,No facilities
+R12_C20,20,12,144.979,144.982,-37.801,-37.798,144.9805,-37.7995,East Melbourne,water,0,No facilities
+R12_C20,20,12,144.979,144.982,-37.801,-37.798,144.9805,-37.7995,East Melbourne,basic_need,0,No facilities
+R12_C20,20,12,144.979,144.982,-37.801,-37.798,144.9805,-37.7995,East Melbourne,study_rest,0,No facilities
+R12_C21,21,12,144.982,144.985,-37.801,-37.798,144.9835,-37.7995,East Melbourne,water,0,No facilities
+R12_C21,21,12,144.982,144.985,-37.801,-37.798,144.9835,-37.7995,East Melbourne,basic_need,0,No facilities
+R12_C21,21,12,144.982,144.985,-37.801,-37.798,144.9835,-37.7995,East Melbourne,study_rest,0,No facilities
+R12_C22,22,12,144.985,144.988,-37.801,-37.798,144.9865,-37.7995,East Melbourne,water,0,No facilities
+R12_C22,22,12,144.985,144.988,-37.801,-37.798,144.9865,-37.7995,East Melbourne,basic_need,0,No facilities
+R12_C22,22,12,144.985,144.988,-37.801,-37.798,144.9865,-37.7995,East Melbourne,study_rest,0,No facilities
+R12_C23,23,12,144.988,144.991,-37.801,-37.798,144.9895,-37.7995,East Melbourne,water,0,No facilities
+R12_C23,23,12,144.988,144.991,-37.801,-37.798,144.9895,-37.7995,East Melbourne,basic_need,0,No facilities
+R12_C23,23,12,144.988,144.991,-37.801,-37.798,144.9895,-37.7995,East Melbourne,study_rest,0,No facilities
+R12_C24,24,12,144.991,144.994,-37.801,-37.798,144.9925,-37.7995,East Melbourne,water,0,No facilities
+R12_C24,24,12,144.991,144.994,-37.801,-37.798,144.9925,-37.7995,East Melbourne,basic_need,0,No facilities
+R12_C24,24,12,144.991,144.994,-37.801,-37.798,144.9925,-37.7995,East Melbourne,study_rest,0,No facilities
+R12_C25,25,12,144.994,144.996,-37.801,-37.798,144.995,-37.7995,East Melbourne,water,0,No facilities
+R12_C25,25,12,144.994,144.996,-37.801,-37.798,144.995,-37.7995,East Melbourne,basic_need,0,No facilities
+R12_C25,25,12,144.994,144.996,-37.801,-37.798,144.995,-37.7995,East Melbourne,study_rest,0,No facilities
+R13_C1,1,13,144.922,144.925,-37.798,-37.795,144.9235,-37.7965,Carlton,water,1,Has facilities
+R13_C1,1,13,144.922,144.925,-37.798,-37.795,144.9235,-37.7965,Carlton,basic_need,0,No facilities
+R13_C1,1,13,144.922,144.925,-37.798,-37.795,144.9235,-37.7965,Carlton,study_rest,0,No facilities
+R13_C2,2,13,144.925,144.928,-37.798,-37.795,144.9265,-37.7965,Carlton,water,2,Has facilities
+R13_C2,2,13,144.925,144.928,-37.798,-37.795,144.9265,-37.7965,Carlton,basic_need,0,No facilities
+R13_C2,2,13,144.925,144.928,-37.798,-37.795,144.9265,-37.7965,Carlton,study_rest,0,No facilities
+R13_C3,3,13,144.928,144.931,-37.798,-37.795,144.9295,-37.7965,Carlton,water,1,Has facilities
+R13_C3,3,13,144.928,144.931,-37.798,-37.795,144.9295,-37.7965,Carlton,basic_need,0,No facilities
+R13_C3,3,13,144.928,144.931,-37.798,-37.795,144.9295,-37.7965,Carlton,study_rest,0,No facilities
+R13_C4,4,13,144.931,144.934,-37.798,-37.795,144.9325,-37.7965,Carlton,water,0,No facilities
+R13_C4,4,13,144.931,144.934,-37.798,-37.795,144.9325,-37.7965,Carlton,basic_need,0,No facilities
+R13_C4,4,13,144.931,144.934,-37.798,-37.795,144.9325,-37.7965,Carlton,study_rest,0,No facilities
+R13_C5,5,13,144.934,144.937,-37.798,-37.795,144.9355,-37.7965,Carlton,water,0,No facilities
+R13_C5,5,13,144.934,144.937,-37.798,-37.795,144.9355,-37.7965,Carlton,basic_need,0,No facilities
+R13_C5,5,13,144.934,144.937,-37.798,-37.795,144.9355,-37.7965,Carlton,study_rest,0,No facilities
+R13_C6,6,13,144.937,144.94,-37.798,-37.795,144.9385,-37.7965,Carlton,water,2,Has facilities
+R13_C6,6,13,144.937,144.94,-37.798,-37.795,144.9385,-37.7965,Carlton,basic_need,0,No facilities
+R13_C6,6,13,144.937,144.94,-37.798,-37.795,144.9385,-37.7965,Carlton,study_rest,0,No facilities
+R13_C7,7,13,144.94,144.943,-37.798,-37.795,144.9415,-37.7965,Carlton,water,0,No facilities
+R13_C7,7,13,144.94,144.943,-37.798,-37.795,144.9415,-37.7965,Carlton,basic_need,0,No facilities
+R13_C7,7,13,144.94,144.943,-37.798,-37.795,144.9415,-37.7965,Carlton,study_rest,0,No facilities
+R13_C8,8,13,144.943,144.946,-37.798,-37.795,144.9445,-37.7965,Carlton,water,1,Has facilities
+R13_C8,8,13,144.943,144.946,-37.798,-37.795,144.9445,-37.7965,Carlton,basic_need,0,No facilities
+R13_C8,8,13,144.943,144.946,-37.798,-37.795,144.9445,-37.7965,Carlton,study_rest,0,No facilities
+R13_C9,9,13,144.946,144.949,-37.798,-37.795,144.9475,-37.7965,Carlton,water,1,Has facilities
+R13_C9,9,13,144.946,144.949,-37.798,-37.795,144.9475,-37.7965,Carlton,basic_need,0,No facilities
+R13_C9,9,13,144.946,144.949,-37.798,-37.795,144.9475,-37.7965,Carlton,study_rest,0,No facilities
+R13_C10,10,13,144.949,144.952,-37.798,-37.795,144.9505,-37.7965,Carlton,water,1,Has facilities
+R13_C10,10,13,144.949,144.952,-37.798,-37.795,144.9505,-37.7965,Carlton,basic_need,1,Has facilities
+R13_C10,10,13,144.949,144.952,-37.798,-37.795,144.9505,-37.7965,Carlton,study_rest,0,No facilities
+R13_C11,11,13,144.952,144.955,-37.798,-37.795,144.9535,-37.7965,Carlton,water,4,Has facilities
+R13_C11,11,13,144.952,144.955,-37.798,-37.795,144.9535,-37.7965,Carlton,basic_need,1,Has facilities
+R13_C11,11,13,144.952,144.955,-37.798,-37.795,144.9535,-37.7965,Carlton,study_rest,1,Has facilities
+R13_C12,12,13,144.955,144.958,-37.798,-37.795,144.9565,-37.7965,Carlton,water,0,No facilities
+R13_C12,12,13,144.955,144.958,-37.798,-37.795,144.9565,-37.7965,Carlton,basic_need,0,No facilities
+R13_C12,12,13,144.955,144.958,-37.798,-37.795,144.9565,-37.7965,Carlton,study_rest,1,Has facilities
+R13_C13,13,13,144.958,144.961,-37.798,-37.795,144.9595,-37.7965,Carlton,water,0,No facilities
+R13_C13,13,13,144.958,144.961,-37.798,-37.795,144.9595,-37.7965,Carlton,basic_need,0,No facilities
+R13_C13,13,13,144.958,144.961,-37.798,-37.795,144.9595,-37.7965,Carlton,study_rest,0,No facilities
+R13_C14,14,13,144.961,144.964,-37.798,-37.795,144.9625,-37.7965,Carlton,water,0,No facilities
+R13_C14,14,13,144.961,144.964,-37.798,-37.795,144.9625,-37.7965,Carlton,basic_need,0,No facilities
+R13_C14,14,13,144.961,144.964,-37.798,-37.795,144.9625,-37.7965,Carlton,study_rest,0,No facilities
+R13_C15,15,13,144.964,144.967,-37.798,-37.795,144.9655,-37.7965,Carlton,water,0,No facilities
+R13_C15,15,13,144.964,144.967,-37.798,-37.795,144.9655,-37.7965,Carlton,basic_need,0,No facilities
+R13_C15,15,13,144.964,144.967,-37.798,-37.795,144.9655,-37.7965,Carlton,study_rest,0,No facilities
+R13_C16,16,13,144.967,144.97,-37.798,-37.795,144.9685,-37.7965,Carlton,water,4,Has facilities
+R13_C16,16,13,144.967,144.97,-37.798,-37.795,144.9685,-37.7965,Carlton,basic_need,0,No facilities
+R13_C16,16,13,144.967,144.97,-37.798,-37.795,144.9685,-37.7965,Carlton,study_rest,0,No facilities
+R13_C17,17,13,144.97,144.973,-37.798,-37.795,144.9715,-37.7965,Carlton,water,2,Has facilities
+R13_C17,17,13,144.97,144.973,-37.798,-37.795,144.9715,-37.7965,Carlton,basic_need,0,No facilities
+R13_C17,17,13,144.97,144.973,-37.798,-37.795,144.9715,-37.7965,Carlton,study_rest,0,No facilities
+R13_C18,18,13,144.973,144.976,-37.798,-37.795,144.9745,-37.7965,Carlton,water,1,Has facilities
+R13_C18,18,13,144.973,144.976,-37.798,-37.795,144.9745,-37.7965,Carlton,basic_need,0,No facilities
+R13_C18,18,13,144.973,144.976,-37.798,-37.795,144.9745,-37.7965,Carlton,study_rest,0,No facilities
+R13_C19,19,13,144.976,144.979,-37.798,-37.795,144.9775,-37.7965,East Melbourne,water,0,No facilities
+R13_C19,19,13,144.976,144.979,-37.798,-37.795,144.9775,-37.7965,East Melbourne,basic_need,0,No facilities
+R13_C19,19,13,144.976,144.979,-37.798,-37.795,144.9775,-37.7965,East Melbourne,study_rest,0,No facilities
+R13_C20,20,13,144.979,144.982,-37.798,-37.795,144.9805,-37.7965,East Melbourne,water,0,No facilities
+R13_C20,20,13,144.979,144.982,-37.798,-37.795,144.9805,-37.7965,East Melbourne,basic_need,0,No facilities
+R13_C20,20,13,144.979,144.982,-37.798,-37.795,144.9805,-37.7965,East Melbourne,study_rest,0,No facilities
+R13_C21,21,13,144.982,144.985,-37.798,-37.795,144.9835,-37.7965,East Melbourne,water,0,No facilities
+R13_C21,21,13,144.982,144.985,-37.798,-37.795,144.9835,-37.7965,East Melbourne,basic_need,0,No facilities
+R13_C21,21,13,144.982,144.985,-37.798,-37.795,144.9835,-37.7965,East Melbourne,study_rest,0,No facilities
+R13_C22,22,13,144.985,144.988,-37.798,-37.795,144.9865,-37.7965,East Melbourne,water,0,No facilities
+R13_C22,22,13,144.985,144.988,-37.798,-37.795,144.9865,-37.7965,East Melbourne,basic_need,0,No facilities
+R13_C22,22,13,144.985,144.988,-37.798,-37.795,144.9865,-37.7965,East Melbourne,study_rest,0,No facilities
+R13_C23,23,13,144.988,144.991,-37.798,-37.795,144.9895,-37.7965,East Melbourne,water,0,No facilities
+R13_C23,23,13,144.988,144.991,-37.798,-37.795,144.9895,-37.7965,East Melbourne,basic_need,0,No facilities
+R13_C23,23,13,144.988,144.991,-37.798,-37.795,144.9895,-37.7965,East Melbourne,study_rest,0,No facilities
+R13_C24,24,13,144.991,144.994,-37.798,-37.795,144.9925,-37.7965,East Melbourne,water,0,No facilities
+R13_C24,24,13,144.991,144.994,-37.798,-37.795,144.9925,-37.7965,East Melbourne,basic_need,0,No facilities
+R13_C24,24,13,144.991,144.994,-37.798,-37.795,144.9925,-37.7965,East Melbourne,study_rest,0,No facilities
+R13_C25,25,13,144.994,144.996,-37.798,-37.795,144.995,-37.7965,East Melbourne,water,0,No facilities
+R13_C25,25,13,144.994,144.996,-37.798,-37.795,144.995,-37.7965,East Melbourne,basic_need,0,No facilities
+R13_C25,25,13,144.994,144.996,-37.798,-37.795,144.995,-37.7965,East Melbourne,study_rest,0,No facilities
+R14_C1,1,14,144.922,144.925,-37.795,-37.792,144.9235,-37.7935,Carlton,water,2,Has facilities
+R14_C1,1,14,144.922,144.925,-37.795,-37.792,144.9235,-37.7935,Carlton,basic_need,0,No facilities
+R14_C1,1,14,144.922,144.925,-37.795,-37.792,144.9235,-37.7935,Carlton,study_rest,0,No facilities
+R14_C2,2,14,144.925,144.928,-37.795,-37.792,144.9265,-37.7935,Carlton,water,0,No facilities
+R14_C2,2,14,144.925,144.928,-37.795,-37.792,144.9265,-37.7935,Carlton,basic_need,0,No facilities
+R14_C2,2,14,144.925,144.928,-37.795,-37.792,144.9265,-37.7935,Carlton,study_rest,0,No facilities
+R14_C3,3,14,144.928,144.931,-37.795,-37.792,144.9295,-37.7935,Carlton,water,3,Has facilities
+R14_C3,3,14,144.928,144.931,-37.795,-37.792,144.9295,-37.7935,Carlton,basic_need,1,Has facilities
+R14_C3,3,14,144.928,144.931,-37.795,-37.792,144.9295,-37.7935,Carlton,study_rest,0,No facilities
+R14_C4,4,14,144.931,144.934,-37.795,-37.792,144.9325,-37.7935,Carlton,water,0,No facilities
+R14_C4,4,14,144.931,144.934,-37.795,-37.792,144.9325,-37.7935,Carlton,basic_need,0,No facilities
+R14_C4,4,14,144.931,144.934,-37.795,-37.792,144.9325,-37.7935,Carlton,study_rest,0,No facilities
+R14_C5,5,14,144.934,144.937,-37.795,-37.792,144.9355,-37.7935,Carlton,water,0,No facilities
+R14_C5,5,14,144.934,144.937,-37.795,-37.792,144.9355,-37.7935,Carlton,basic_need,0,No facilities
+R14_C5,5,14,144.934,144.937,-37.795,-37.792,144.9355,-37.7935,Carlton,study_rest,0,No facilities
+R14_C6,6,14,144.937,144.94,-37.795,-37.792,144.9385,-37.7935,Carlton,water,0,No facilities
+R14_C6,6,14,144.937,144.94,-37.795,-37.792,144.9385,-37.7935,Carlton,basic_need,0,No facilities
+R14_C6,6,14,144.937,144.94,-37.795,-37.792,144.9385,-37.7935,Carlton,study_rest,0,No facilities
+R14_C7,7,14,144.94,144.943,-37.795,-37.792,144.9415,-37.7935,Carlton,water,1,Has facilities
+R14_C7,7,14,144.94,144.943,-37.795,-37.792,144.9415,-37.7935,Carlton,basic_need,0,No facilities
+R14_C7,7,14,144.94,144.943,-37.795,-37.792,144.9415,-37.7935,Carlton,study_rest,0,No facilities
+R14_C8,8,14,144.943,144.946,-37.795,-37.792,144.9445,-37.7935,Carlton,water,0,No facilities
+R14_C8,8,14,144.943,144.946,-37.795,-37.792,144.9445,-37.7935,Carlton,basic_need,0,No facilities
+R14_C8,8,14,144.943,144.946,-37.795,-37.792,144.9445,-37.7935,Carlton,study_rest,0,No facilities
+R14_C9,9,14,144.946,144.949,-37.795,-37.792,144.9475,-37.7935,Carlton,water,0,No facilities
+R14_C9,9,14,144.946,144.949,-37.795,-37.792,144.9475,-37.7935,Carlton,basic_need,0,No facilities
+R14_C9,9,14,144.946,144.949,-37.795,-37.792,144.9475,-37.7935,Carlton,study_rest,0,No facilities
+R14_C10,10,14,144.949,144.952,-37.795,-37.792,144.9505,-37.7935,Carlton,water,0,No facilities
+R14_C10,10,14,144.949,144.952,-37.795,-37.792,144.9505,-37.7935,Carlton,basic_need,0,No facilities
+R14_C10,10,14,144.949,144.952,-37.795,-37.792,144.9505,-37.7935,Carlton,study_rest,0,No facilities
+R14_C11,11,14,144.952,144.955,-37.795,-37.792,144.9535,-37.7935,Carlton,water,0,No facilities
+R14_C11,11,14,144.952,144.955,-37.795,-37.792,144.9535,-37.7935,Carlton,basic_need,0,No facilities
+R14_C11,11,14,144.952,144.955,-37.795,-37.792,144.9535,-37.7935,Carlton,study_rest,0,No facilities
+R14_C12,12,14,144.955,144.958,-37.795,-37.792,144.9565,-37.7935,Carlton,water,0,No facilities
+R14_C12,12,14,144.955,144.958,-37.795,-37.792,144.9565,-37.7935,Carlton,basic_need,1,Has facilities
+R14_C12,12,14,144.955,144.958,-37.795,-37.792,144.9565,-37.7935,Carlton,study_rest,0,No facilities
+R14_C13,13,14,144.958,144.961,-37.795,-37.792,144.9595,-37.7935,Carlton,water,1,Has facilities
+R14_C13,13,14,144.958,144.961,-37.795,-37.792,144.9595,-37.7935,Carlton,basic_need,0,No facilities
+R14_C13,13,14,144.958,144.961,-37.795,-37.792,144.9595,-37.7935,Carlton,study_rest,0,No facilities
+R14_C14,14,14,144.961,144.964,-37.795,-37.792,144.9625,-37.7935,Carlton,water,0,No facilities
+R14_C14,14,14,144.961,144.964,-37.795,-37.792,144.9625,-37.7935,Carlton,basic_need,0,No facilities
+R14_C14,14,14,144.961,144.964,-37.795,-37.792,144.9625,-37.7935,Carlton,study_rest,0,No facilities
+R14_C15,15,14,144.964,144.967,-37.795,-37.792,144.9655,-37.7935,Carlton,water,0,No facilities
+R14_C15,15,14,144.964,144.967,-37.795,-37.792,144.9655,-37.7935,Carlton,basic_need,0,No facilities
+R14_C15,15,14,144.964,144.967,-37.795,-37.792,144.9655,-37.7935,Carlton,study_rest,0,No facilities
+R14_C16,16,14,144.967,144.97,-37.795,-37.792,144.9685,-37.7935,Carlton,water,1,Has facilities
+R14_C16,16,14,144.967,144.97,-37.795,-37.792,144.9685,-37.7935,Carlton,basic_need,0,No facilities
+R14_C16,16,14,144.967,144.97,-37.795,-37.792,144.9685,-37.7935,Carlton,study_rest,0,No facilities
+R14_C17,17,14,144.97,144.973,-37.795,-37.792,144.9715,-37.7935,Carlton,water,2,Has facilities
+R14_C17,17,14,144.97,144.973,-37.795,-37.792,144.9715,-37.7935,Carlton,basic_need,0,No facilities
+R14_C17,17,14,144.97,144.973,-37.795,-37.792,144.9715,-37.7935,Carlton,study_rest,0,No facilities
+R14_C18,18,14,144.973,144.976,-37.795,-37.792,144.9745,-37.7935,Carlton,water,1,Has facilities
+R14_C18,18,14,144.973,144.976,-37.795,-37.792,144.9745,-37.7935,Carlton,basic_need,1,Has facilities
+R14_C18,18,14,144.973,144.976,-37.795,-37.792,144.9745,-37.7935,Carlton,study_rest,0,No facilities
+R14_C19,19,14,144.976,144.979,-37.795,-37.792,144.9775,-37.7935,East Melbourne,water,0,No facilities
+R14_C19,19,14,144.976,144.979,-37.795,-37.792,144.9775,-37.7935,East Melbourne,basic_need,0,No facilities
+R14_C19,19,14,144.976,144.979,-37.795,-37.792,144.9775,-37.7935,East Melbourne,study_rest,0,No facilities
+R14_C20,20,14,144.979,144.982,-37.795,-37.792,144.9805,-37.7935,East Melbourne,water,0,No facilities
+R14_C20,20,14,144.979,144.982,-37.795,-37.792,144.9805,-37.7935,East Melbourne,basic_need,0,No facilities
+R14_C20,20,14,144.979,144.982,-37.795,-37.792,144.9805,-37.7935,East Melbourne,study_rest,0,No facilities
+R14_C21,21,14,144.982,144.985,-37.795,-37.792,144.9835,-37.7935,East Melbourne,water,0,No facilities
+R14_C21,21,14,144.982,144.985,-37.795,-37.792,144.9835,-37.7935,East Melbourne,basic_need,0,No facilities
+R14_C21,21,14,144.982,144.985,-37.795,-37.792,144.9835,-37.7935,East Melbourne,study_rest,0,No facilities
+R14_C22,22,14,144.985,144.988,-37.795,-37.792,144.9865,-37.7935,East Melbourne,water,0,No facilities
+R14_C22,22,14,144.985,144.988,-37.795,-37.792,144.9865,-37.7935,East Melbourne,basic_need,0,No facilities
+R14_C22,22,14,144.985,144.988,-37.795,-37.792,144.9865,-37.7935,East Melbourne,study_rest,0,No facilities
+R14_C23,23,14,144.988,144.991,-37.795,-37.792,144.9895,-37.7935,East Melbourne,water,0,No facilities
+R14_C23,23,14,144.988,144.991,-37.795,-37.792,144.9895,-37.7935,East Melbourne,basic_need,0,No facilities
+R14_C23,23,14,144.988,144.991,-37.795,-37.792,144.9895,-37.7935,East Melbourne,study_rest,0,No facilities
+R14_C24,24,14,144.991,144.994,-37.795,-37.792,144.9925,-37.7935,East Melbourne,water,0,No facilities
+R14_C24,24,14,144.991,144.994,-37.795,-37.792,144.9925,-37.7935,East Melbourne,basic_need,0,No facilities
+R14_C24,24,14,144.991,144.994,-37.795,-37.792,144.9925,-37.7935,East Melbourne,study_rest,0,No facilities
+R14_C25,25,14,144.994,144.996,-37.795,-37.792,144.995,-37.7935,East Melbourne,water,0,No facilities
+R14_C25,25,14,144.994,144.996,-37.795,-37.792,144.995,-37.7935,East Melbourne,basic_need,0,No facilities
+R14_C25,25,14,144.994,144.996,-37.795,-37.792,144.995,-37.7935,East Melbourne,study_rest,0,No facilities
+R15_C1,1,15,144.922,144.925,-37.792,-37.79,144.9235,-37.791,Carlton,water,1,Has facilities
+R15_C1,1,15,144.922,144.925,-37.792,-37.79,144.9235,-37.791,Carlton,basic_need,0,No facilities
+R15_C1,1,15,144.922,144.925,-37.792,-37.79,144.9235,-37.791,Carlton,study_rest,0,No facilities
+R15_C2,2,15,144.925,144.928,-37.792,-37.79,144.9265,-37.791,Carlton,water,1,Has facilities
+R15_C2,2,15,144.925,144.928,-37.792,-37.79,144.9265,-37.791,Carlton,basic_need,0,No facilities
+R15_C2,2,15,144.925,144.928,-37.792,-37.79,144.9265,-37.791,Carlton,study_rest,0,No facilities
+R15_C3,3,15,144.928,144.931,-37.792,-37.79,144.9295,-37.791,Carlton,water,0,No facilities
+R15_C3,3,15,144.928,144.931,-37.792,-37.79,144.9295,-37.791,Carlton,basic_need,0,No facilities
+R15_C3,3,15,144.928,144.931,-37.792,-37.79,144.9295,-37.791,Carlton,study_rest,0,No facilities
+R15_C4,4,15,144.931,144.934,-37.792,-37.79,144.9325,-37.791,Carlton,water,1,Has facilities
+R15_C4,4,15,144.931,144.934,-37.792,-37.79,144.9325,-37.791,Carlton,basic_need,0,No facilities
+R15_C4,4,15,144.931,144.934,-37.792,-37.79,144.9325,-37.791,Carlton,study_rest,0,No facilities
+R15_C5,5,15,144.934,144.937,-37.792,-37.79,144.9355,-37.791,Carlton,water,0,No facilities
+R15_C5,5,15,144.934,144.937,-37.792,-37.79,144.9355,-37.791,Carlton,basic_need,0,No facilities
+R15_C5,5,15,144.934,144.937,-37.792,-37.79,144.9355,-37.791,Carlton,study_rest,0,No facilities
+R15_C6,6,15,144.937,144.94,-37.792,-37.79,144.9385,-37.791,Carlton,water,0,No facilities
+R15_C6,6,15,144.937,144.94,-37.792,-37.79,144.9385,-37.791,Carlton,basic_need,0,No facilities
+R15_C6,6,15,144.937,144.94,-37.792,-37.79,144.9385,-37.791,Carlton,study_rest,0,No facilities
+R15_C7,7,15,144.94,144.943,-37.792,-37.79,144.9415,-37.791,Carlton,water,0,No facilities
+R15_C7,7,15,144.94,144.943,-37.792,-37.79,144.9415,-37.791,Carlton,basic_need,0,No facilities
+R15_C7,7,15,144.94,144.943,-37.792,-37.79,144.9415,-37.791,Carlton,study_rest,0,No facilities
+R15_C8,8,15,144.943,144.946,-37.792,-37.79,144.9445,-37.791,Carlton,water,1,Has facilities
+R15_C8,8,15,144.943,144.946,-37.792,-37.79,144.9445,-37.791,Carlton,basic_need,1,Has facilities
+R15_C8,8,15,144.943,144.946,-37.792,-37.79,144.9445,-37.791,Carlton,study_rest,0,No facilities
+R15_C9,9,15,144.946,144.949,-37.792,-37.79,144.9475,-37.791,Carlton,water,0,No facilities
+R15_C9,9,15,144.946,144.949,-37.792,-37.79,144.9475,-37.791,Carlton,basic_need,0,No facilities
+R15_C9,9,15,144.946,144.949,-37.792,-37.79,144.9475,-37.791,Carlton,study_rest,0,No facilities
+R15_C10,10,15,144.949,144.952,-37.792,-37.79,144.9505,-37.791,Carlton,water,1,Has facilities
+R15_C10,10,15,144.949,144.952,-37.792,-37.79,144.9505,-37.791,Carlton,basic_need,0,No facilities
+R15_C10,10,15,144.949,144.952,-37.792,-37.79,144.9505,-37.791,Carlton,study_rest,0,No facilities
+R15_C11,11,15,144.952,144.955,-37.792,-37.79,144.9535,-37.791,Carlton,water,0,No facilities
+R15_C11,11,15,144.952,144.955,-37.792,-37.79,144.9535,-37.791,Carlton,basic_need,0,No facilities
+R15_C11,11,15,144.952,144.955,-37.792,-37.79,144.9535,-37.791,Carlton,study_rest,0,No facilities
+R15_C12,12,15,144.955,144.958,-37.792,-37.79,144.9565,-37.791,Carlton,water,1,Has facilities
+R15_C12,12,15,144.955,144.958,-37.792,-37.79,144.9565,-37.791,Carlton,basic_need,0,No facilities
+R15_C12,12,15,144.955,144.958,-37.792,-37.79,144.9565,-37.791,Carlton,study_rest,0,No facilities
+R15_C13,13,15,144.958,144.961,-37.792,-37.79,144.9595,-37.791,Carlton,water,0,No facilities
+R15_C13,13,15,144.958,144.961,-37.792,-37.79,144.9595,-37.791,Carlton,basic_need,0,No facilities
+R15_C13,13,15,144.958,144.961,-37.792,-37.79,144.9595,-37.791,Carlton,study_rest,0,No facilities
+R15_C14,14,15,144.961,144.964,-37.792,-37.79,144.9625,-37.791,Carlton,water,1,Has facilities
+R15_C14,14,15,144.961,144.964,-37.792,-37.79,144.9625,-37.791,Carlton,basic_need,0,No facilities
+R15_C14,14,15,144.961,144.964,-37.792,-37.79,144.9625,-37.791,Carlton,study_rest,0,No facilities
+R15_C15,15,15,144.964,144.967,-37.792,-37.79,144.9655,-37.791,Carlton,water,0,No facilities
+R15_C15,15,15,144.964,144.967,-37.792,-37.79,144.9655,-37.791,Carlton,basic_need,0,No facilities
+R15_C15,15,15,144.964,144.967,-37.792,-37.79,144.9655,-37.791,Carlton,study_rest,0,No facilities
+R15_C16,16,15,144.967,144.97,-37.792,-37.79,144.9685,-37.791,Carlton,water,0,No facilities
+R15_C16,16,15,144.967,144.97,-37.792,-37.79,144.9685,-37.791,Carlton,basic_need,0,No facilities
+R15_C16,16,15,144.967,144.97,-37.792,-37.79,144.9685,-37.791,Carlton,study_rest,0,No facilities
+R15_C17,17,15,144.97,144.973,-37.792,-37.79,144.9715,-37.791,Carlton,water,0,No facilities
+R15_C17,17,15,144.97,144.973,-37.792,-37.79,144.9715,-37.791,Carlton,basic_need,0,No facilities
+R15_C17,17,15,144.97,144.973,-37.792,-37.79,144.9715,-37.791,Carlton,study_rest,0,No facilities
+R15_C18,18,15,144.973,144.976,-37.792,-37.79,144.9745,-37.791,Carlton,water,0,No facilities
+R15_C18,18,15,144.973,144.976,-37.792,-37.79,144.9745,-37.791,Carlton,basic_need,0,No facilities
+R15_C18,18,15,144.973,144.976,-37.792,-37.79,144.9745,-37.791,Carlton,study_rest,0,No facilities
+R15_C19,19,15,144.976,144.979,-37.792,-37.79,144.9775,-37.791,East Melbourne,water,0,No facilities
+R15_C19,19,15,144.976,144.979,-37.792,-37.79,144.9775,-37.791,East Melbourne,basic_need,0,No facilities
+R15_C19,19,15,144.976,144.979,-37.792,-37.79,144.9775,-37.791,East Melbourne,study_rest,0,No facilities
+R15_C20,20,15,144.979,144.982,-37.792,-37.79,144.9805,-37.791,East Melbourne,water,0,No facilities
+R15_C20,20,15,144.979,144.982,-37.792,-37.79,144.9805,-37.791,East Melbourne,basic_need,0,No facilities
+R15_C20,20,15,144.979,144.982,-37.792,-37.79,144.9805,-37.791,East Melbourne,study_rest,0,No facilities
+R15_C21,21,15,144.982,144.985,-37.792,-37.79,144.9835,-37.791,East Melbourne,water,0,No facilities
+R15_C21,21,15,144.982,144.985,-37.792,-37.79,144.9835,-37.791,East Melbourne,basic_need,0,No facilities
+R15_C21,21,15,144.982,144.985,-37.792,-37.79,144.9835,-37.791,East Melbourne,study_rest,0,No facilities
+R15_C22,22,15,144.985,144.988,-37.792,-37.79,144.9865,-37.791,East Melbourne,water,0,No facilities
+R15_C22,22,15,144.985,144.988,-37.792,-37.79,144.9865,-37.791,East Melbourne,basic_need,0,No facilities
+R15_C22,22,15,144.985,144.988,-37.792,-37.79,144.9865,-37.791,East Melbourne,study_rest,0,No facilities
+R15_C23,23,15,144.988,144.991,-37.792,-37.79,144.9895,-37.791,East Melbourne,water,0,No facilities
+R15_C23,23,15,144.988,144.991,-37.792,-37.79,144.9895,-37.791,East Melbourne,basic_need,0,No facilities
+R15_C23,23,15,144.988,144.991,-37.792,-37.79,144.9895,-37.791,East Melbourne,study_rest,0,No facilities
+R15_C24,24,15,144.991,144.994,-37.792,-37.79,144.9925,-37.791,East Melbourne,water,0,No facilities
+R15_C24,24,15,144.991,144.994,-37.792,-37.79,144.9925,-37.791,East Melbourne,basic_need,0,No facilities
+R15_C24,24,15,144.991,144.994,-37.792,-37.79,144.9925,-37.791,East Melbourne,study_rest,0,No facilities
+R15_C25,25,15,144.994,144.996,-37.792,-37.79,144.995,-37.791,East Melbourne,water,0,No facilities
+R15_C25,25,15,144.994,144.996,-37.792,-37.79,144.995,-37.791,East Melbourne,basic_need,0,No facilities
+R15_C25,25,15,144.994,144.996,-37.792,-37.79,144.995,-37.791,East Melbourne,study_rest,0,No facilities

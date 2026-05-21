@@ -1,0 +1,511 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "background": "#f3f4f4",
+  "title": {
+    "text": "Free Facilities Split by Type",
+    "subtitle": "Separate maps make it easier to see how toilets, drinking water, and study places occupy different parts of central Melbourne",
+    "anchor": "start",
+    "font": "Inter, Arial, sans-serif",
+    "fontSize": 20,
+    "subtitleFontSize": 12,
+    "color": "#2f3437",
+    "subtitleColor": "#667078",
+    "offset": 10
+  },
+  "hconcat": [
+    {
+      "width": 255,
+      "height": 315,
+      "title": {
+        "text": "Map 1: Toilets only",
+        "anchor": "start",
+        "font": "Inter, Arial, sans-serif",
+        "fontSize": 13,
+        "color": "#384046",
+        "fontWeight": "bold"
+      },
+      "projection": {
+        "type": "mercator",
+        "center": [
+          144.962,
+          -37.813
+        ],
+        "scale": 470000
+      },
+      "layer": [
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#b8c0c6",
+            "strokeWidth": 2,
+            "opacity": 0.92,
+            "clip": true
+          }
+        },
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#8f9aa3",
+            "strokeWidth": 2.6,
+            "opacity": 0.62,
+            "clip": true
+          },
+          "transform": [
+            {
+              "filter": "datum.properties.road_class === 'major'"
+            }
+          ]
+        },
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#ffffff",
+            "strokeWidth": 1.05,
+            "opacity": 0.98,
+            "clip": true
+          }
+        },
+        {
+          "data": {
+            "url": "student_free_facilities_map_ready_v4 (1).csv"
+          },
+          "transform": [
+            {
+              "filter": "datum.facility_type === 'toilet'"
+            },
+            {
+              "calculate": "toNumber(datum.longitude)",
+              "as": "lon"
+            },
+            {
+              "calculate": "toNumber(datum.latitude)",
+              "as": "lat"
+            },
+            {
+              "calculate": "'Toilets'",
+              "as": "legend_item"
+            }
+          ],
+          "mark": {
+            "type": "circle",
+            "filled": true,
+            "size": 92,
+            "stroke": "#ffffff",
+            "strokeWidth": 1.25,
+            "opacity": 0.94,
+            "clip": true
+          },
+          "encoding": {
+            "longitude": {
+              "field": "lon",
+              "type": "quantitative"
+            },
+            "latitude": {
+              "field": "lat",
+              "type": "quantitative"
+            },
+            "color": {
+              "field": "legend_item",
+              "type": "nominal",
+              "title": "Legend",
+              "scale": {
+                "domain": [
+                  "Toilets"
+                ],
+                "range": [
+                  "#E07A5F"
+                ]
+              },
+              "legend": {
+                "orient": "bottom",
+                "symbolType": "circle"
+              }
+            },
+            "tooltip": [
+              {
+                "field": "facility_name",
+                "type": "nominal",
+                "title": "Facility"
+              },
+              {
+                "field": "facility_type",
+                "type": "nominal",
+                "title": "Type"
+              },
+              {
+                "field": "student_need_category",
+                "type": "nominal",
+                "title": "Student need"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "width": 255,
+      "height": 315,
+      "title": {
+        "text": "Map 2: Drinking water only",
+        "anchor": "start",
+        "font": "Inter, Arial, sans-serif",
+        "fontSize": 13,
+        "color": "#384046",
+        "fontWeight": "bold"
+      },
+      "projection": {
+        "type": "mercator",
+        "center": [
+          144.962,
+          -37.813
+        ],
+        "scale": 470000
+      },
+      "layer": [
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#b8c0c6",
+            "strokeWidth": 2,
+            "opacity": 0.92,
+            "clip": true
+          }
+        },
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#8f9aa3",
+            "strokeWidth": 2.6,
+            "opacity": 0.62,
+            "clip": true
+          },
+          "transform": [
+            {
+              "filter": "datum.properties.road_class === 'major'"
+            }
+          ]
+        },
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#ffffff",
+            "strokeWidth": 1.05,
+            "opacity": 0.98,
+            "clip": true
+          }
+        },
+        {
+          "data": {
+            "url": "student_free_facilities_map_ready_v4 (1).csv"
+          },
+          "transform": [
+            {
+              "filter": "datum.facility_type === 'drinking_fountain'"
+            },
+            {
+              "calculate": "toNumber(datum.longitude)",
+              "as": "lon"
+            },
+            {
+              "calculate": "toNumber(datum.latitude)",
+              "as": "lat"
+            },
+            {
+              "calculate": "'Drinking water'",
+              "as": "legend_item"
+            }
+          ],
+          "mark": {
+            "type": "circle",
+            "filled": true,
+            "size": 92,
+            "stroke": "#ffffff",
+            "strokeWidth": 1.25,
+            "opacity": 0.94,
+            "clip": true
+          },
+          "encoding": {
+            "longitude": {
+              "field": "lon",
+              "type": "quantitative"
+            },
+            "latitude": {
+              "field": "lat",
+              "type": "quantitative"
+            },
+            "color": {
+              "field": "legend_item",
+              "type": "nominal",
+              "title": "Legend",
+              "scale": {
+                "domain": [
+                  "Drinking water"
+                ],
+                "range": [
+                  "#2E86C1"
+                ]
+              },
+              "legend": {
+                "orient": "bottom",
+                "symbolType": "circle"
+              }
+            },
+            "tooltip": [
+              {
+                "field": "facility_name",
+                "type": "nominal",
+                "title": "Facility"
+              },
+              {
+                "field": "facility_type",
+                "type": "nominal",
+                "title": "Type"
+              },
+              {
+                "field": "student_need_category",
+                "type": "nominal",
+                "title": "Student need"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "width": 255,
+      "height": 315,
+      "title": {
+        "text": "Map 3: Study places only",
+        "anchor": "start",
+        "font": "Inter, Arial, sans-serif",
+        "fontSize": 13,
+        "color": "#384046",
+        "fontWeight": "bold"
+      },
+      "projection": {
+        "type": "mercator",
+        "center": [
+          144.962,
+          -37.813
+        ],
+        "scale": 470000
+      },
+      "layer": [
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#b8c0c6",
+            "strokeWidth": 2,
+            "opacity": 0.92,
+            "clip": true
+          }
+        },
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#8f9aa3",
+            "strokeWidth": 2.6,
+            "opacity": 0.62,
+            "clip": true
+          },
+          "transform": [
+            {
+              "filter": "datum.properties.road_class === 'major'"
+            }
+          ]
+        },
+        {
+          "data": {
+            "url": "melbourne_central_osm_roads.geojson",
+            "format": {
+              "type": "json",
+              "property": "features"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "filled": false,
+            "stroke": "#ffffff",
+            "strokeWidth": 1.05,
+            "opacity": 0.98,
+            "clip": true
+          }
+        },
+        {
+          "data": {
+            "url": "student_free_facilities_map_ready_v4 (1).csv"
+          },
+          "transform": [
+            {
+              "filter": "datum.facility_type === 'study_place'"
+            },
+            {
+              "calculate": "toNumber(datum.longitude)",
+              "as": "lon"
+            },
+            {
+              "calculate": "toNumber(datum.latitude)",
+              "as": "lat"
+            },
+            {
+              "calculate": "'Study places'",
+              "as": "legend_item"
+            }
+          ],
+          "mark": {
+            "type": "circle",
+            "filled": true,
+            "size": 92,
+            "stroke": "#ffffff",
+            "strokeWidth": 1.25,
+            "opacity": 0.94,
+            "clip": true
+          },
+          "encoding": {
+            "longitude": {
+              "field": "lon",
+              "type": "quantitative"
+            },
+            "latitude": {
+              "field": "lat",
+              "type": "quantitative"
+            },
+            "color": {
+              "field": "legend_item",
+              "type": "nominal",
+              "title": "Legend",
+              "scale": {
+                "domain": [
+                  "Study places"
+                ],
+                "range": [
+                  "#3D9970"
+                ]
+              },
+              "legend": {
+                "orient": "bottom",
+                "symbolType": "circle"
+              }
+            },
+            "tooltip": [
+              {
+                "field": "facility_name",
+                "type": "nominal",
+                "title": "Facility"
+              },
+              {
+                "field": "facility_type",
+                "type": "nominal",
+                "title": "Type"
+              },
+              {
+                "field": "student_need_category",
+                "type": "nominal",
+                "title": "Student need"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "spacing": 18,
+  "resolve": {
+    "scale": {
+      "color": "independent"
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelColor": "#5f686f",
+      "titleColor": "#384046",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "legend": {
+      "titleFont": "Inter, Arial, sans-serif",
+      "labelFont": "Inter, Arial, sans-serif",
+      "titleColor": "#384046",
+      "labelColor": "#384046",
+      "orient": "right",
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "font": "Inter, Arial, sans-serif"
+    },
+    "font": "Inter, Arial, sans-serif"
+  }
+}
